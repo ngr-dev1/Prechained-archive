@@ -1,0 +1,86 @@
+{
+  "name": "cosmiconfig",
+  "version": "10.0.1",
+  "ecosystem": "npm",
+  "description": "Find and load configuration from a package.json property, rc file, TypeScript module, and more!",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^5.4.1",
+    "env-paths": "^2.2.1"
+  },
+  "devDependencies": {
+    "husky": "^8.0.3",
+    "eslint": "^8.48.0",
+    "vitest": "^0.34.3",
+    "prettier": "^3.0.3",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.2.2",
+    "@types/node": "^14",
+    "lint-staged": "^14.0.1",
+    "parent-module": "^3.0.0",
+    "@types/js-yaml": "^4.0.5",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-import": "^2.28.1",
+    "eslint-plugin-vitest": "^0.2.8",
+    "eslint-config-prettier": "^9.0.0",
+    "@typescript-eslint/parser": "^6.5.0",
+    "@vitest/coverage-istanbul": "^0.34.3",
+    "@typescript-eslint/eslint-plugin": "^6.5.0",
+    "eslint-config-davidtheclark-node": "^0.2.2",
+    "eslint-import-resolver-typescript": "^3.6.0"
+  },
+  "peerDependencies": {},
+  "engines": {
+    "node": "^22.18 || >= 24"
+  },
+  "scripts": {
+    "install": null,
+    "preinstall": null,
+    "postinstall": null,
+    "prepare": "husky install",
+    "prepublish": null,
+    "prepublishOnly": "npm run check:all && npm run build"
+  },
+  "maintainers": [
+    {
+      "name": "davidtheclark",
+      "email": "david.dave.clark@gmail.com"
+    },
+    {
+      "name": "d-fischer",
+      "email": "daniel@d-fischer.dev"
+    }
+  ],
+  "author": {
+    "name": "Daniel Fischer",
+    "email": "daniel@d-fischer.dev"
+  },
+  "publishedAt": "2026-08-30T14:18:35.098Z",
+  "dist": {
+    "integrity": "sha512-/zvGoYn0y27QTBmK+0B+oPdEPC4fKGUmJsMTQbDjqph00TrkqfVFW/M+C6ya54sYCgHC6QCwK/mI6djt8cEGHQ==",
+    "shasum": "af7d6e328a18a7b04fc20c8064bf3c74ae452549",
+    "tarball": "https://registry.npmjs.org/cosmiconfig/-/cosmiconfig-10.0.1.tgz",
+    "fileCount": 31,
+    "unpackedSize": 79267
+  },
+  "repository": {
+    "url": "git+https://github.com/cosmiconfig/cosmiconfig.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/cosmiconfig/cosmiconfig#readme",
+  "bugs": {
+    "url": "https://github.com/cosmiconfig/cosmiconfig/issues"
+  },
+  "keywords": [
+    "load",
+    "configuration",
+    "config"
+  ],
+  "_npmUser": {
+    "name": "d-fischer",
+    "email": "daniel@d-fischer.dev"
+  },
+  "captured_at": "2026-11-28T22:22:28.729Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
