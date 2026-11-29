@@ -1,0 +1,52 @@
+{
+  "name": "owo-colors",
+  "version": "4.4.1",
+  "ecosystem": "cargo",
+  "description": "Zero-allocation terminal colors that'll make people go owo",
+  "license": "MIT",
+  "checksum": "83aa311bb2fea0015723819d8bb5a009ed8587a124a6e05e5d2a7462b23f7edc",
+  "features": {
+    "alloc": [],
+    "supports-colors": [
+      "dep:supports-color-2",
+      "supports-color"
+    ]
+  },
+  "downloads": 33112,
+  "yanked": false,
+  "repository": "https://github.com/owo-colors/owo-colors",
+  "homepage": null,
+  "keywords": [
+    "ansi_term",
+    "cli",
+    "color",
+    "no-std",
+    "terminal"
+  ],
+  "categories": [
+    "Command-line interface",
+    "No dynamic allocation"
+  ],
+  "dependencies": [
+    {
+      "name": "supports-color",
+      "requirement": "^3.0.0",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    },
+    {
+      "name": "supports-color",
+      "requirement": "^2.0",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": null,
+  "publishedAt": "2026-11-27T23:33:19.350635Z",
+  "captured_at": "2026-11-29T18:24:14.913Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
