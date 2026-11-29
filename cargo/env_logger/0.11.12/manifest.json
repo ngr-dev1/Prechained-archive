@@ -1,0 +1,94 @@
+{
+  "name": "env_logger",
+  "version": "0.11.12",
+  "ecosystem": "cargo",
+  "description": "A logging implementation for `log` which is configured via an environment\nvariable.\n",
+  "license": "MIT OR Apache-2.0",
+  "checksum": "82bdfc6e01c305a3ea46ed815b06ac0b379d7c5eac588fa4464048d731c4dcdf",
+  "features": {
+    "auto-color": [
+      "color",
+      "anstream/auto"
+    ],
+    "color": [
+      "dep:anstream",
+      "dep:anstyle"
+    ],
+    "default": [
+      "auto-color",
+      "humantime",
+      "regex"
+    ],
+    "humantime": [
+      "dep:jiff"
+    ],
+    "kv": [
+      "log/kv"
+    ],
+    "regex": [
+      "env_filter/regex"
+    ],
+    "unstable-kv": [
+      "kv"
+    ]
+  },
+  "downloads": 892030,
+  "yanked": false,
+  "repository": "https://github.com/rust-cli/env_logger",
+  "homepage": null,
+  "keywords": [
+    "log",
+    "logger",
+    "logging"
+  ],
+  "categories": [
+    "Debugging"
+  ],
+  "dependencies": [
+    {
+      "name": "env_filter",
+      "requirement": "^2.0.0",
+      "kind": "normal",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "log",
+      "requirement": "^0.4.29",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "anstream",
+      "requirement": "^1.0.0",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    },
+    {
+      "name": "anstyle",
+      "requirement": "^1.0.13",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    },
+    {
+      "name": "jiff",
+      "requirement": "^1.0.1",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 6743,
+    "login": "epage",
+    "name": "Ed Page"
+  },
+  "publishedAt": "2026-11-20T19:42:21.755257Z",
+  "captured_at": "2026-11-29T22:18:25.371Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
