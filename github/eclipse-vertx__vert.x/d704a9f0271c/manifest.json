@@ -1,0 +1,61 @@
+{
+  "repo": "eclipse-vertx/vert.x",
+  "commit_sha": "d704a9f0271c54e34ab3425106a49221199a2ba6",
+  "tree_sha": "d6ae20d8a36435814dd47ad650a702926824cc22",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "Vert.x is a tool-kit for building reactive applications on the JVM",
+  "license": "NOASSERTION",
+  "license_name": "Other",
+  "stars": 14686,
+  "watchers": 14686,
+  "forks": 2134,
+  "open_issues": 243,
+  "language": "Java",
+  "topics": [
+    "concurrency",
+    "event-loop",
+    "high-performance",
+    "http2",
+    "java",
+    "jvm",
+    "netty",
+    "nio",
+    "non-blocking",
+    "reactive",
+    "vertx"
+  ],
+  "commit_message": "Fix WebSocket client idle timeout not applied during the upgrade handshake\n\nMotivation:\n\nThe idle timeout configured on WebSocketClientOptions is not enforced while the client waits for the HTTP upgrade response: Http1ClientConnection#handleIdle returns early when no request is pending, current or in flight, and toWebSocket does not register one. A server that accepts the connection but never replies leaves the connect future pending forever unless WebSocketConnectOptions#setTimeout is set.\n\nCha",
+  "commit_author": {
+    "name": "Julien Viet",
+    "email": "julien@julienviet.com",
+    "date": "2026-11-26T14:39:06Z"
+  },
+  "commit_committer": {
+    "name": "Julien Viet",
+    "email": "julien@julienviet.com",
+    "date": "2026-11-26T15:30:47Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "3b3dddfa91a142ff536aaf04dc5f9906177b9d7d"
+  ],
+  "github_author_login": "vietj",
+  "github_committer_login": "vietj",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-11-29T13:52:38Z",
+  "created_at": "2011-06-17T14:54:55Z",
+  "homepage": "https://vertx.io",
+  "size_kb": 124123,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-11-30T02:02:34.582Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
