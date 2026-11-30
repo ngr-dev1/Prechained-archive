@@ -1,0 +1,60 @@
+{
+  "repo": "apache/logging-log4j2",
+  "commit_sha": "b923704232f7f1243f0d8de1a5a7ad8c4c2b6a99",
+  "tree_sha": "6d9c209523cc795a410ef538ce8887515e9a5cae",
+  "branch": "2.x",
+  "ecosystem": "github",
+  "description": "Apache Log4j is a versatile, feature-rich, efficient logging API and backend for Java.",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 3644,
+  "watchers": 3644,
+  "forks": 1765,
+  "open_issues": 203,
+  "language": "Java",
+  "topics": [
+    "apache",
+    "api",
+    "java",
+    "jvm",
+    "library",
+    "log4j",
+    "log4j2",
+    "logger",
+    "logging",
+    "syslog"
+  ],
+  "commit_message": "Fix plugin builders in GraalVM native images (#4441) (#4442)\n\n* Fix plugin builders in GraalVM native images (#4441)\n\n`PluginBuilder` read all declared fields of a builder class hierarchy.\n`GraalVmProcessor` registers only the builder fields that have one of\nits parameter annotations, and `@PluginAttribute` and the constraint\nannotations were not in that list.\n\nOn recent GraalVM versions, `getDeclaredFields()` also returns fields\nthat are not registered, and `Field.get()` on such a field throws\n",
+  "commit_author": {
+    "name": "Tyler Gregory",
+    "email": "tyler.w.gregory@gmail.com",
+    "date": "2026-11-26T05:25:28Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T05:25:28Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "c33cc96b26450ae0bf28dc90093a9778edca8762"
+  ],
+  "github_author_login": "typat",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "2.x",
+  "pushed_at": "2026-11-30T16:50:31Z",
+  "created_at": "2013-06-12T07:00:19Z",
+  "homepage": "https://logging.apache.org/log4j/2.x",
+  "size_kb": 164974,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-11-30T19:21:19.958Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
