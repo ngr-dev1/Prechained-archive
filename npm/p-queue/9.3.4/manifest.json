@@ -1,0 +1,91 @@
+{
+  "name": "p-queue",
+  "version": "9.3.4",
+  "ecosystem": "npm",
+  "description": "Promise queue with concurrency control",
+  "license": "MIT",
+  "dependencies": {
+    "p-timeout": "^7.0.0",
+    "eventemitter3": "^5.0.4"
+  },
+  "devDependencies": {
+    "xo": "^1.2.2",
+    "tsd": "^0.33.0",
+    "tsx": "^4.20.5",
+    "delay": "^6.0.0",
+    "del-cli": "^6.0.0",
+    "p-defer": "^4.0.1",
+    "in-range": "^3.0.0",
+    "benchmark": "^2.1.4",
+    "time-span": "^5.1.0",
+    "random-int": "^3.1.0",
+    "typescript": "^5.9.2",
+    "@types/node": "^25.6.0",
+    "@types/benchmark": "^2.1.5",
+    "@sindresorhus/tsconfig": "^8.0.1"
+  },
+  "peerDependencies": {},
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install": null,
+    "preinstall": null,
+    "postinstall": null,
+    "prepare": null,
+    "prepublish": null,
+    "prepublishOnly": "del-cli dist && tsc"
+  },
+  "maintainers": [
+    {
+      "name": "sindresorhus",
+      "email": "sindresorhus@gmail.com"
+    }
+  ],
+  "author": null,
+  "publishedAt": "2026-10-11T08:14:16.423Z",
+  "dist": {
+    "integrity": "sha512-bpTeG3CuPiOgPcDqn51QUsRYshkiKiaG+hP49tCGI0+nT92h7rqD4LPKZzP8kwab/OniQf+ntA4ta6yCp1eA0Q==",
+    "shasum": "fb34351f2b96dd3ffb58f48fa6c251abee3c704e",
+    "tarball": "https://registry.npmjs.org/p-queue/-/p-queue-9.3.4.tgz",
+    "fileCount": 13,
+    "unpackedSize": 84771
+  },
+  "repository": {
+    "url": "git+https://github.com/sindresorhus/p-queue.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/sindresorhus/p-queue#readme",
+  "bugs": {
+    "url": "https://github.com/sindresorhus/p-queue/issues"
+  },
+  "keywords": [
+    "promise",
+    "queue",
+    "enqueue",
+    "limit",
+    "limited",
+    "concurrency",
+    "throttle",
+    "throat",
+    "rate",
+    "batch",
+    "ratelimit",
+    "priority",
+    "priorityqueue",
+    "fifo",
+    "job",
+    "task",
+    "async",
+    "await",
+    "promises",
+    "bluebird"
+  ],
+  "_npmUser": {
+    "name": "sindresorhus",
+    "email": "sindresorhus@gmail.com"
+  },
+  "captured_at": "2026-11-30T05:13:56.742Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
