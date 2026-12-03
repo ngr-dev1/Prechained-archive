@@ -1,0 +1,53 @@
+{
+  "repo": "dotnet/runtime",
+  "commit_sha": "4c3c15ce09e962942f29778d5b36f55beb3b9f98",
+  "tree_sha": "40750da8fe070cf42cabfd4af3a1e2ed41bd8b44",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 18480,
+  "watchers": 18480,
+  "forks": 5786,
+  "open_issues": 8564,
+  "language": "C#",
+  "topics": [
+    "dotnet",
+    "hacktoberfest",
+    "help-wanted"
+  ],
+  "commit_message": "Keep a modified field type's custom modifiers in PersistedAssemblyBuilder (#137543)\n\n`PersistedAssemblyBuilder` users calling `DefineField(name, type,\nattributes)` with a modified type, from `Type.MakeModifiedSignatureType`\nor `FieldInfo.GetModifiedFieldType()`, get a saved field without the\ntype's custom modifiers. Since #123925 a null modifier array falls back\nto the type's own modifiers when a signature is written, but\n`FieldBuilderImpl` reported a null array as `Type.EmptyTypes`, so for\nfiel",
+  "commit_author": {
+    "name": "Iurie Caraion",
+    "email": "444025+caraioniurie47@users.noreply.github.com",
+    "date": "2026-12-02T03:41:25Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-02T03:41:25Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "01308afa4df6c39a6c9b36009334e516dae00042"
+  ],
+  "github_author_login": "caraioniurie47",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-03T11:54:57Z",
+  "created_at": "2019-09-24T23:36:39Z",
+  "homepage": "https://docs.microsoft.com/dotnet/core/",
+  "size_kb": 1271858,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-03T12:43:55.728Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
