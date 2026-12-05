@@ -1,0 +1,45 @@
+{
+  "name": "rustc-hash",
+  "version": "2.1.4",
+  "ecosystem": "cargo",
+  "description": "A speedy, non-cryptographic hashing algorithm used by rustc",
+  "license": "Apache-2.0 OR MIT",
+  "checksum": "ca420ddf5554e546a707e0ecb8bd311d505ee00b40982a7064b8bdc48aa59336",
+  "features": {
+    "default": [
+      "std"
+    ],
+    "nightly": [],
+    "rand": [
+      "dep:rand",
+      "std"
+    ],
+    "std": []
+  },
+  "downloads": 0,
+  "yanked": false,
+  "repository": "https://github.com/rust-lang/rustc-hash",
+  "homepage": null,
+  "keywords": [
+    "fxhash",
+    "hash",
+    "hasher",
+    "rustc"
+  ],
+  "categories": [],
+  "dependencies": [
+    {
+      "name": "rand",
+      "requirement": "^0.9",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": null,
+  "publishedAt": "2026-12-04T22:49:57.568826Z",
+  "captured_at": "2026-12-05T00:24:16.481Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
