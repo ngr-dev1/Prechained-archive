@@ -1,0 +1,113 @@
+{
+  "name": "brotli",
+  "version": "9.1.5",
+  "ecosystem": "cargo",
+  "description": "A brotli compressor and decompressor that with an interface avoiding the rust stdlib. This makes it suitable for embedded devices and kernels. It is designed with a pluggable allocator so that the standard lib's allocator may be employed. The default build also includes a stdlib allocator and stream interface. Disable this with --features=no-stdlib. All included code is safe.",
+  "license": "BSD-3-Clause AND MIT",
+  "checksum": "8aa80dae1bf2461007e6b64308edc7c59b1aca84e5b0fc59dc0a22606d897a86",
+  "features": {
+    "benchmark": [
+      "brotli-decompressor/benchmark"
+    ],
+    "billing": [],
+    "default": [
+      "std"
+    ],
+    "disable-timer": [
+      "brotli-decompressor/disable-timer"
+    ],
+    "disallow_large_window_size": [],
+    "external-literal-probability": [],
+    "ffi-api": [
+      "brotli-decompressor/ffi-api"
+    ],
+    "float64": [],
+    "floating_point_context_mixing": [],
+    "no-stdlib-ffi-binding": [],
+    "pass-through-ffi-panics": [],
+    "portable-float": [],
+    "safe": [],
+    "seccomp": [
+      "alloc-no-stdlib/unsafe",
+      "brotli-decompressor/seccomp"
+    ],
+    "simd": [],
+    "std": [
+      "alloc-stdlib",
+      "brotli-decompressor/std"
+    ],
+    "validation": [
+      "sha2"
+    ],
+    "vector_scratch_space": []
+  },
+  "downloads": 138238,
+  "yanked": false,
+  "repository": "https://github.com/dropbox/rust-brotli",
+  "homepage": "https://github.com/dropbox/rust-brotli",
+  "keywords": [
+    "decompression",
+    "nostd",
+    "huffman",
+    "brotli",
+    "lz77"
+  ],
+  "categories": [
+    "Compression",
+    "No standard library"
+  ],
+  "dependencies": [
+    {
+      "name": "alloc-no-stdlib",
+      "requirement": ">=3.0.0, <4.0.0",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "alloc-no-stdlib",
+      "requirement": ">=3.0.0, <4.0.0",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "brotli-decompressor",
+      "requirement": ">=6.2, <7",
+      "kind": "normal",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "rustversion",
+      "requirement": "^1.0",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "alloc-stdlib",
+      "requirement": ">=0.3.0, <0.4",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    },
+    {
+      "name": "sha2",
+      "requirement": "~0.10",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 4185,
+    "login": "danielrh",
+    "name": "Daniel"
+  },
+  "publishedAt": "2026-12-04T07:39:13.124083Z",
+  "captured_at": "2026-12-06T00:08:27.390Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
