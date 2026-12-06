@@ -1,0 +1,58 @@
+{
+  "repo": "pnpm/pnpm",
+  "commit_sha": "84e5a8517d7d748de0478e8a14f34340ecb95f3d",
+  "tree_sha": "c046aa7d7452bfaf39318625249bc3d30fdd8804",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Fast, disk space efficient package manager",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 37221,
+  "watchers": 37221,
+  "forks": 2023,
+  "open_issues": 9,
+  "language": "Rust",
+  "topics": [
+    "dependency-manager",
+    "install",
+    "javascript",
+    "modules",
+    "node",
+    "nodejs",
+    "npm",
+    "package-manager"
+  ],
+  "commit_message": "feat(reporter): show when an install is resolving peer dependencies (#18718)\n\nPeer resolution runs after the last package is resolved and can take\nseveral seconds in a large workspace (about 9.6s on the 114-project\nworkspace measured in pnpm/tasks#16). No event fires during it, so the\nprogress line freezes and the install looks hung. This is the last open\nitem of pnpm/tasks#16. The performance items there are done or ruled\nout. This PR does not close the task.\n\n**Wire.** The fresh-lockfile insta",
+  "commit_author": {
+    "name": "Zoltan Kochan",
+    "email": "z@kochan.io",
+    "date": "2026-12-05T21:52:41Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-05T21:52:41Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "568b11677ff39d8bfd17658df9ba0d87e9088240"
+  ],
+  "github_author_login": "zkochan",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-05T23:33:37Z",
+  "created_at": "2016-01-28T07:40:43Z",
+  "homepage": "https://pnpm.io",
+  "size_kb": 322899,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-06T00:08:28.475Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
