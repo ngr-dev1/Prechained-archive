@@ -1,0 +1,58 @@
+{
+  "repo": "pytorch/pytorch",
+  "commit_sha": "9bf5be99f155efc31cfa835563732061d5defa9a",
+  "tree_sha": "37d106fb5ea4529b846051bbd6e2b55d1a2ec502",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+  "license": "NOASSERTION",
+  "license_name": "Other",
+  "stars": 106039,
+  "watchers": 106039,
+  "forks": 30708,
+  "open_issues": 19234,
+  "language": "Python",
+  "topics": [
+    "autograd",
+    "deep-learning",
+    "gpu",
+    "machine-learning",
+    "neural-network",
+    "numpy",
+    "python",
+    "tensor"
+  ],
+  "commit_message": "[inductor] Skip fusion benchmarking for mix-order reductions (#208373)\n\n## Linked issue or supporting maintainer\n\nI am a contributor.\n\n## BC-breaking?\n\nNo.\n\n## Summary (human written only)\nCurrently mix order reductions (enabled by default) will cause `benchmark_fusion` to break during compilation with `NotImplementedError: unexpected group` if a mix order pair is in the graph. To fix the crash, we skip benchmarking on mix order fusions if both flags are enabled on any mix order fusions. We shou",
+  "commit_author": {
+    "name": "Warren Deng",
+    "email": "warrdeng@meta.com",
+    "date": "2026-12-07T10:28:04Z"
+  },
+  "commit_committer": {
+    "name": "PyTorch MergeBot",
+    "email": "pytorchmergebot@users.noreply.github.com",
+    "date": "2026-12-07T10:28:04Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "fe61c8407a3c2fed0018f2a6952ff729ed08a587"
+  ],
+  "github_author_login": "warrendeng",
+  "github_committer_login": "pytorchmergebot",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-07T11:32:38Z",
+  "created_at": "2016-08-13T05:26:41Z",
+  "homepage": "https://pytorch.org",
+  "size_kb": 1762780,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-07T11:44:07.997Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
