@@ -1,0 +1,182 @@
+{
+  "name": "QRCoder",
+  "version": "1.8.1",
+  "ecosystem": "nuget",
+  "description": "QRCoder is a simple library, written in C#.NET, which enables you to create QR codes.",
+  "license": "MIT",
+  "licenseExpression": "MIT",
+  "authors": [
+    "Raffael Herrmann",
+    "Shane Krueger"
+  ],
+  "owners": [],
+  "tags": [
+    "c#",
+    "csharp",
+    "qr",
+    "qrcoder",
+    "qrcode",
+    "qr-generator",
+    "qr-code-generator"
+  ],
+  "projectUrl": null,
+  "repositoryUrl": null,
+  "repositoryType": null,
+  "repositoryCommit": null,
+  "dependencies": [
+    {
+      "id": "NETStandard.Library",
+      "range": "[1.6.1, )",
+      "targetFramework": ".NETStandard1.3"
+    },
+    {
+      "id": "System.Text.Encoding.CodePages",
+      "range": "[5.0.0, )",
+      "targetFramework": ".NETStandard1.3"
+    },
+    {
+      "id": "System.Drawing.Common",
+      "range": "[5.0.3, )",
+      "targetFramework": "net5.0"
+    },
+    {
+      "id": "System.Drawing.Common",
+      "range": "[6.0.0, )",
+      "targetFramework": "net6.0"
+    },
+    {
+      "id": "System.Drawing.Common",
+      "range": "[5.0.3, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Text.Encoding.CodePages",
+      "range": "[5.0.0, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Drawing.Common",
+      "range": "[5.0.3, )",
+      "targetFramework": ".NETStandard2.1"
+    },
+    {
+      "id": "System.Text.Encoding.CodePages",
+      "range": "[5.0.0, )",
+      "targetFramework": ".NETStandard2.1"
+    }
+  ],
+  "dependencyGroups": [
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netframework3.5",
+      "@type": "PackageDependencyGroup",
+      "targetFramework": ".NETFramework3.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netframework4.0",
+      "@type": "PackageDependencyGroup",
+      "targetFramework": ".NETFramework4.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard1.3",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard1.3/netstandard.library",
+          "@type": "PackageDependency",
+          "id": "NETStandard.Library",
+          "range": "[1.6.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/netstandard.library/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard1.3/system.text.encoding.codepages",
+          "@type": "PackageDependency",
+          "id": "System.Text.Encoding.CodePages",
+          "range": "[5.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.text.encoding.codepages/index.json"
+        }
+      ],
+      "targetFramework": ".NETStandard1.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/net5.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/net5.0/system.drawing.common",
+          "@type": "PackageDependency",
+          "id": "System.Drawing.Common",
+          "range": "[5.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.drawing.common/index.json"
+        }
+      ],
+      "targetFramework": "net5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/net6.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/net6.0/system.drawing.common",
+          "@type": "PackageDependency",
+          "id": "System.Drawing.Common",
+          "range": "[6.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.drawing.common/index.json"
+        }
+      ],
+      "targetFramework": "net6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.0/system.drawing.common",
+          "@type": "PackageDependency",
+          "id": "System.Drawing.Common",
+          "range": "[5.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.drawing.common/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.0/system.text.encoding.codepages",
+          "@type": "PackageDependency",
+          "id": "System.Text.Encoding.CodePages",
+          "range": "[5.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.text.encoding.codepages/index.json"
+        }
+      ],
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.1",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.1/system.drawing.common",
+          "@type": "PackageDependency",
+          "id": "System.Drawing.Common",
+          "range": "[5.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.drawing.common/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.10.13.04.00.33/qrcoder.1.8.1.json#dependencygroup/.netstandard2.1/system.text.encoding.codepages",
+          "@type": "PackageDependency",
+          "id": "System.Text.Encoding.CodePages",
+          "range": "[5.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.text.encoding.codepages/index.json"
+        }
+      ],
+      "targetFramework": ".NETStandard2.1"
+    }
+  ],
+  "publishedAt": "2026-10-13T03:56:55.92+00:00",
+  "listed": true,
+  "requireLicenseAcceptance": false,
+  "minClientVersion": null,
+  "packageHash": null,
+  "packageHashAlgorithm": null,
+  "iconUrl": "https://api.nuget.org/v3-flatcontainer/qrcoder/1.8.1/icon",
+  "readmeUrl": "https://www.nuget.org/packages/QRCoder/1.8.1#show-readme-container",
+  "captured_at": "2026-12-07T02:30:27.501Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
