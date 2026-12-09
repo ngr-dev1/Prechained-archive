@@ -1,0 +1,55 @@
+{
+  "repo": "pinojs/pino",
+  "commit_sha": "8faeddc588a19343ddd4e901c99de6809d5d4dab",
+  "tree_sha": "4c51f6213ac13a32ed9b100ae3d2dcb9c640906e",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "🌲 super fast, all natural json logger",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 18335,
+  "watchers": 18335,
+  "forks": 1040,
+  "open_issues": 179,
+  "language": "JavaScript",
+  "topics": [
+    "fast",
+    "json",
+    "logger",
+    "nodejs",
+    "pino"
+  ],
+  "commit_message": "fix(child): give a child redactor the safe stringifier (#2507)\n\npino.js binds the serializer it hands to redaction() so the fallback can\nreach safe-stable-stringify. child() rebuilt the same wiring with the raw\nstringify, and @pinojs/redact calls that serializer as a plain function, so\n`this` was undefined, the fallback threw, and every value it touched came\nback as the \"unable to serialize\" literal. A child with its own redact\ntherefore replaced the whole redacted branch, losing the field it wa",
+  "commit_author": {
+    "name": "Luan Taraschi",
+    "email": "130802253+luantaraschi@users.noreply.github.com",
+    "date": "2026-11-27T13:03:50Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T13:03:50Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "e63c31af2ea4ff839ea4d31d18f657dc6d2c318c"
+  ],
+  "github_author_login": "luantaraschi",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-11-27T13:03:50Z",
+  "created_at": "2016-02-16T14:14:29Z",
+  "homepage": "http://getpino.io",
+  "size_kb": 3499,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-09T17:13:55.378Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
