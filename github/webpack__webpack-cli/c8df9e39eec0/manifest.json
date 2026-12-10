@@ -1,0 +1,53 @@
+{
+  "repo": "webpack/webpack-cli",
+  "commit_sha": "c8df9e39eec001b1bb36ba37d8cc75b2f65d5a57",
+  "tree_sha": "131137ab374ad003bba28d336469ae894e4d25bc",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Webpack's Command Line Interface",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 2622,
+  "watchers": 2622,
+  "forks": 682,
+  "open_issues": 3,
+  "language": "JavaScript",
+  "topics": [
+    "cli",
+    "scaffold",
+    "webpack"
+  ],
+  "commit_message": "fix: track config paths of array configs passed with `--config` and keep failure exit codes on watch shutdown (#4916)\n\n* fix: track config paths of array configs passed with `--config` and keep failure exit codes on watch shutdown\n\n- `loadConfig`: store the config path on every configuration of a file\n  exporting an array, both with one and with several `--config` options\n  (it was set on the array itself or on the `loadConfig` options object),\n  so `configtest`, `cache.buildDependencies.default",
+  "commit_author": {
+    "name": "Alexander Akait",
+    "email": "4567934+alexander-akait@users.noreply.github.com",
+    "date": "2026-12-08T04:22:29Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-08T04:22:29Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "404c7d1c95cafebfe0be4073890f09b4211c8176"
+  ],
+  "github_author_login": "alexander-akait",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-08T04:23:59Z",
+  "created_at": "2016-12-15T23:05:08Z",
+  "homepage": "https://webpack.js.org/api/cli",
+  "size_kb": 31150,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-10T19:15:42.771Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
