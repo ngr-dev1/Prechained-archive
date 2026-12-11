@@ -1,0 +1,56 @@
+{
+  "repo": "facebook/react",
+  "commit_sha": "b5cdbc463b4b45680bad4fec214bf58ccad2323d",
+  "tree_sha": "73341e82a0498601cc65a4d5f55c0202b3145ea8",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "The library for web and native user interfaces.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 252523,
+  "watchers": 252523,
+  "forks": 51896,
+  "open_issues": 1723,
+  "language": "JavaScript",
+  "topics": [
+    "declarative",
+    "frontend",
+    "javascript",
+    "library",
+    "react",
+    "ui"
+  ],
+  "commit_message": "[Flight] Assign a late `Error.cause` on the Error in DEV (#38283)\n\nIn DEV, an Error passed through Flight can end up with `cause` set to\n`null` when the cause was not ready at the time the Error arrived.\n\n```js\nconst error = new Error('failed', {cause: clientReference});\nrenderToReadableStream({error});\n```\n\nIn DEV the server writes an Error with its `cause`, and an\nAggregateError with its `errors`. Here the cause is a client reference,\nso on the client it is not available until its module has l",
+  "commit_author": {
+    "name": "dan",
+    "email": "dan.abramov@me.com",
+    "date": "2026-12-10T11:43:16Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-10T11:43:16Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "ae6cb5be8911aba06f401322c3da1555d64cc724"
+  ],
+  "github_author_login": "gaearon",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-11T04:56:50Z",
+  "created_at": "2013-05-24T16:15:54Z",
+  "homepage": "https://react.dev",
+  "size_kb": 1169977,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-11T11:24:49.807Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
