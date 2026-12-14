@@ -1,0 +1,53 @@
+{
+  "repo": "image-rs/image",
+  "commit_sha": "e0aed3a8bc71434623d55912aa672a42486e4e3c",
+  "tree_sha": "269d3bf5c6689453b455daf1d3fea3d59cbd9f25",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Encoding and decoding images in Rust",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 5939,
+  "watchers": 5939,
+  "forks": 762,
+  "open_issues": 253,
+  "language": "Rust",
+  "topics": [
+    "decoding-images",
+    "pixel",
+    "rust"
+  ],
+  "commit_message": "Fix vertical resize accumulator starting at 1.0\n\nSince \"Remove Pixel channels4/from_channels\" (20a23082) the accumulator in\n`vertical_sample` is initialised with `Rgba([1.0; 4])` instead of zero, so\nevery channel of every resized image comes out one step too bright. A\nconstant `Rgb([10, 20, 30])` image resized with any filter gives\n`Rgb([11, 21, 31])`.\n\nStart the accumulator at zero again and add a test that resizing constant\nRgb8/Rgba8/Luma8 images preserves them for every `FilterType`.",
+  "commit_author": {
+    "name": "yasuomaidana",
+    "email": "yasuomaidana@gmail.com",
+    "date": "2026-10-28T04:57:58Z"
+  },
+  "commit_committer": {
+    "name": "yasuomaidana",
+    "email": "yasuomaidana@gmail.com",
+    "date": "2026-10-28T04:57:58Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "075e65d618a323e5cb48c1d8710a2eca25d690c6"
+  ],
+  "github_author_login": "yasuomaidana",
+  "github_committer_login": "yasuomaidana",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-11-11T10:56:23Z",
+  "created_at": "2014-05-25T11:39:07Z",
+  "homepage": null,
+  "size_kb": 42095,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-14T08:56:44.599Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
