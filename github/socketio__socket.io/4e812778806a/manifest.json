@@ -1,0 +1,54 @@
+{
+  "repo": "socketio/socket.io",
+  "commit_sha": "4e812778806af1fac0fcd3f2d5a0747b988699fe",
+  "tree_sha": "66b2b39a9ece013199a97794387104e1b1c900c4",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Bidirectional and low-latency communication for every platform",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 63292,
+  "watchers": 63292,
+  "forks": 10207,
+  "open_issues": 224,
+  "language": "TypeScript",
+  "topics": [
+    "javascript",
+    "nodejs",
+    "socket-io",
+    "websocket"
+  ],
+  "commit_message": "fix(eio-client): respect maxPayload after an empty binary packet (#5662)\n\nBefore this change, an empty Buffer, ArrayBuffer or typed array in the write\nbuffer would turn off the maxPayload check for every packet after it.\n\nRelated: https://github.com/socketio/socket.io/commit/ec10a643b42ed67c541eac3d69beca601835f3a7",
+  "commit_author": {
+    "name": "Shreyansh Jain",
+    "email": "shreyanshjain646@gmail.com",
+    "date": "2026-12-11T08:31:21Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-11T08:31:21Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "e785643e18f67161c1e77fb84bfa28b141271e65"
+  ],
+  "github_author_login": "shreyanshj10",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-11T15:52:52Z",
+  "created_at": "2010-03-11T18:24:48Z",
+  "homepage": "https://socket.io",
+  "size_kb": 34072,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-14T08:57:47.394Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
