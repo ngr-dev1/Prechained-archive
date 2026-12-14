@@ -1,0 +1,59 @@
+{
+  "repo": "theupdateframework/go-tuf",
+  "commit_sha": "5e7f316a133c590fbe0d34e53702d4c8c3720639",
+  "tree_sha": "2d1a0a8e09efd407692df2807c8325b03442b2ff",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "Go implementation of The Update Framework (TUF)",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 730,
+  "watchers": 730,
+  "forks": 147,
+  "open_issues": 22,
+  "language": "Go",
+  "topics": [
+    "chain",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "security",
+    "software",
+    "supply",
+    "supply-chain",
+    "tuf"
+  ],
+  "commit_message": "multirepo: let LocalTargetsDir be left unset (#844)\n\ninitTUFClients falls back to a \"targets\" directory under each\nrepository's metadata directory when MultiRepoConfig.LocalTargetsDir is\nnot set, so that targets from different repositories cannot conflict.\nThat fallback was never reached: MultiRepoConfig.EnsurePathsExist is\ncalled right after it and passes the empty LocalTargetsDir to\nos.MkdirAll, so New failed with \"mkdir : no such file or directory\"\nunless the local cache was disabled.\n\nOnly c",
+  "commit_author": {
+    "name": "Md. Amdadul Bari Imad",
+    "email": "amdadulbari@gmail.com",
+    "date": "2026-12-02T11:18:18Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-02T11:18:18Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "04f3122f8e27b8a2f73c521c6f3ae2282a7c043a"
+  ],
+  "github_author_login": "amdadulbari",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-10T14:18:11Z",
+  "created_at": "2014-12-12T03:31:16Z",
+  "homepage": "https://theupdateframework.com",
+  "size_kb": 3010,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-14T09:03:09.490Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
