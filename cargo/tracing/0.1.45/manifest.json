@@ -1,0 +1,123 @@
+{
+  "name": "tracing",
+  "version": "0.1.45",
+  "ecosystem": "cargo",
+  "description": "Application-level tracing for Rust.\n",
+  "license": "MIT",
+  "checksum": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+  "features": {
+    "async-await": [],
+    "attributes": [
+      "tracing-attributes"
+    ],
+    "default": [
+      "std",
+      "attributes"
+    ],
+    "log-always": [
+      "log"
+    ],
+    "max_level_debug": [],
+    "max_level_error": [],
+    "max_level_info": [],
+    "max_level_off": [],
+    "max_level_trace": [],
+    "max_level_warn": [],
+    "release_max_level_debug": [],
+    "release_max_level_error": [],
+    "release_max_level_info": [],
+    "release_max_level_off": [],
+    "release_max_level_trace": [],
+    "release_max_level_warn": [],
+    "std": [
+      "tracing-core/std"
+    ],
+    "valuable": [
+      "tracing-core/valuable"
+    ]
+  },
+  "downloads": 513636,
+  "yanked": false,
+  "repository": "https://github.com/tokio-rs/tracing",
+  "homepage": "https://tokio.rs",
+  "keywords": [
+    "async",
+    "logging",
+    "metrics",
+    "tracing"
+  ],
+  "categories": [
+    "Asynchronous",
+    "Debugging",
+    "Profiling",
+    "No standard library"
+  ],
+  "dependencies": [
+    {
+      "name": "criterion",
+      "requirement": "^0.3.6",
+      "kind": "dev",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "futures",
+      "requirement": "^0.3.21",
+      "kind": "dev",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "log",
+      "requirement": "^0.4.17",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "pin-project-lite",
+      "requirement": "^0.2.9",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "tracing-core",
+      "requirement": "^0.1.36",
+      "kind": "normal",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "wasm-bindgen-test",
+      "requirement": "^0.3.38",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "log",
+      "requirement": "^0.4.17",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    },
+    {
+      "name": "tracing-attributes",
+      "requirement": "^0.1.32",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 172786,
+    "login": "hds",
+    "name": "Hayden Stainsby"
+  },
+  "publishedAt": "2026-12-14T21:02:45.707107Z",
+  "captured_at": "2026-12-15T19:43:26.172Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
