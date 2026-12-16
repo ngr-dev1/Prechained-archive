@@ -1,0 +1,55 @@
+{
+  "repo": "ossf/scorecard-action",
+  "commit_sha": "df56f2da613afd0cc697279be0dc6885df9bce34",
+  "tree_sha": "e14a7d83b3bdba22921c2b11298c14d69de92515",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Official GitHub Action for OpenSSF Scorecard.",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 438,
+  "watchers": 438,
+  "forks": 95,
+  "open_issues": 43,
+  "language": "Go",
+  "topics": [
+    "github",
+    "github-actions",
+    "openssf-scorecard",
+    "security",
+    "supply-chain"
+  ],
+  "commit_message": ":seedling: Remove the GHCR retention workflow (#1753)\n\nThe weekly retention job deleted every untagged GHCR package version.\nThat was safe when each image was a single manifest. Since\nubuntu-latest moved to Docker 29 with the containerd image store,\nbuild-push-action publishes an OCI image index, and GHCR stores the\nindex's platform and attestation manifests as untagged versions.\n\nOn 2026-11-24 the job deleted 24 untagged versions, including both\nmanifests behind v2.6.0 and latest. Both tags sti",
+  "commit_author": {
+    "name": "Bernát Gábor",
+    "email": "gaborjbernat@gmail.com",
+    "date": "2026-11-24T21:00:02Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T21:00:02Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "e11b7220b1c41fb3294146c361cec8f97bf2fb50"
+  ],
+  "github_author_login": "gaborbernat",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-16T21:12:39Z",
+  "created_at": "2021-10-25T16:29:31Z",
+  "homepage": null,
+  "size_kb": 7721,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-16T22:29:11.132Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
