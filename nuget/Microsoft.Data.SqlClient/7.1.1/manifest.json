@@ -1,0 +1,711 @@
+{
+  "name": "Microsoft.Data.SqlClient",
+  "version": "7.1.1",
+  "ecosystem": "nuget",
+  "description": "The current data provider for SQL Server and Azure SQL databases. This has replaced System.Data.SqlClient. These classes provide access to SQL and encapsulate database-specific protocols, including tabular data stream (TDS).\n\n      Commonly Used Types:\n      Microsoft.Data.SqlClient.SqlConnection\n      Microsoft.Data.SqlClient.SqlException\n      Microsoft.Data.SqlClient.SqlParameter\n      Microsoft.Data.SqlClient.SqlDataReader\n      Microsoft.Data.SqlClient.SqlCommand\n      Microsoft.Data.SqlClient.SqlTransaction\n      Microsoft.Data.SqlClient.SqlParameterCollection\n      Microsoft.Data.SqlClient.SqlClientFactory\n\n      When using NuGet 3.x this package requires at least version 3.4.",
+  "license": "MIT",
+  "licenseExpression": "MIT",
+  "authors": [
+    "Microsoft"
+  ],
+  "owners": [],
+  "tags": [
+    "sqlclient",
+    "microsoft.data.sqlclient"
+  ],
+  "projectUrl": "https://aka.ms/sqlclientproject",
+  "repositoryUrl": null,
+  "repositoryType": null,
+  "repositoryCommit": null,
+  "dependencies": [
+    {
+      "id": "Microsoft.Bcl.Cryptography",
+      "range": "[8.0.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Bcl.TimeProvider",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Internal.Logging",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.SNI",
+      "range": "[7.1.0, 8.0.0)",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.IdentityModel.JsonWebTokens",
+      "range": "[8.16.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "range": "[8.16.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Buffers",
+      "range": "[4.6.1, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Data.Common",
+      "range": "[4.3.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Diagnostics.DiagnosticSource",
+      "range": "[10.0.3, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Memory",
+      "range": "[4.6.3, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Runtime.InteropServices.RuntimeInformation",
+      "range": "[4.3.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Security.Cryptography.Pkcs",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Text.Json",
+      "range": "[10.0.3, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Threading.Channels",
+      "range": "[10.0.3, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.Threading.RateLimiting",
+      "range": "[8.0.0, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "System.ValueTuple",
+      "range": "[4.6.2, )",
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "id": "Microsoft.Bcl.Cryptography",
+      "range": "[8.0.0, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Internal.Logging",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.SNI.runtime",
+      "range": "[7.1.0, 8.0.0)",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "range": "[8.0.1, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.JsonWebTokens",
+      "range": "[8.16.0, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "range": "[8.16.0, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.SqlServer.Server",
+      "range": "[1.0.0, 2.0.0)",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "System.Configuration.ConfigurationManager",
+      "range": "[8.0.1, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "System.Security.Cryptography.Pkcs",
+      "range": "[8.0.1, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "System.Threading.RateLimiting",
+      "range": "[8.0.0, )",
+      "targetFramework": "net8.0"
+    },
+    {
+      "id": "Microsoft.Bcl.Cryptography",
+      "range": "[9.0.18, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Internal.Logging",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.SNI.runtime",
+      "range": "[7.1.0, 8.0.0)",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "range": "[9.0.18, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.JsonWebTokens",
+      "range": "[8.16.0, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "range": "[8.16.0, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.SqlServer.Server",
+      "range": "[1.0.0, 2.0.0)",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "System.Configuration.ConfigurationManager",
+      "range": "[9.0.18, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "System.Security.Cryptography.Pkcs",
+      "range": "[9.0.18, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "System.Threading.RateLimiting",
+      "range": "[9.0.18, )",
+      "targetFramework": "net9.0"
+    },
+    {
+      "id": "Microsoft.Bcl.Cryptography",
+      "range": "[8.0.0, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.Bcl.TimeProvider",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.Internal.Logging",
+      "range": "[7.1.1, 8.0.0)",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.Data.SqlClient.SNI.runtime",
+      "range": "[7.1.0, 8.0.0)",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.JsonWebTokens",
+      "range": "[8.16.0, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "range": "[8.16.0, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "Microsoft.SqlServer.Server",
+      "range": "[1.0.0, 2.0.0)",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Configuration.ConfigurationManager",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Security.Cryptography.Pkcs",
+      "range": "[8.0.1, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Text.Json",
+      "range": "[10.0.3, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Threading.Channels",
+      "range": "[10.0.3, )",
+      "targetFramework": ".NETStandard2.0"
+    },
+    {
+      "id": "System.Threading.RateLimiting",
+      "range": "[8.0.0, )",
+      "targetFramework": ".NETStandard2.0"
+    }
+  ],
+  "dependencyGroups": [
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.bcl.cryptography",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.Cryptography",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.cryptography/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.bcl.timeprovider",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.TimeProvider",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.timeprovider/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.data.sqlclient.extensions.abstractions",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.extensions.abstractions/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.data.sqlclient.internal.logging",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Internal.Logging",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.internal.logging/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.data.sqlclient.sni",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.SNI",
+          "range": "[7.1.0, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.sni/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.extensions.caching.memory",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Extensions.Caching.Memory",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.extensions.caching.memory/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.identitymodel.jsonwebtokens",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.JsonWebTokens",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.jsonwebtokens/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/microsoft.identitymodel.protocols.openidconnect",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.protocols.openidconnect/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.buffers",
+          "@type": "PackageDependency",
+          "id": "System.Buffers",
+          "range": "[4.6.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.buffers/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.data.common",
+          "@type": "PackageDependency",
+          "id": "System.Data.Common",
+          "range": "[4.3.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.data.common/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.diagnostics.diagnosticsource",
+          "@type": "PackageDependency",
+          "id": "System.Diagnostics.DiagnosticSource",
+          "range": "[10.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.diagnostics.diagnosticsource/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.memory",
+          "@type": "PackageDependency",
+          "id": "System.Memory",
+          "range": "[4.6.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.memory/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.runtime.interopservices.runtimeinformation",
+          "@type": "PackageDependency",
+          "id": "System.Runtime.InteropServices.RuntimeInformation",
+          "range": "[4.3.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.runtime.interopservices.runtimeinformation/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.security.cryptography.pkcs",
+          "@type": "PackageDependency",
+          "id": "System.Security.Cryptography.Pkcs",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.security.cryptography.pkcs/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.text.json",
+          "@type": "PackageDependency",
+          "id": "System.Text.Json",
+          "range": "[10.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.text.json/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.threading.channels",
+          "@type": "PackageDependency",
+          "id": "System.Threading.Channels",
+          "range": "[10.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.channels/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.threading.ratelimiting",
+          "@type": "PackageDependency",
+          "id": "System.Threading.RateLimiting",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.ratelimiting/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netframework4.6.2/system.valuetuple",
+          "@type": "PackageDependency",
+          "id": "System.ValueTuple",
+          "range": "[4.6.2, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.valuetuple/index.json"
+        }
+      ],
+      "targetFramework": ".NETFramework4.6.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.bcl.cryptography",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.Cryptography",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.cryptography/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.data.sqlclient.extensions.abstractions",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.extensions.abstractions/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.data.sqlclient.internal.logging",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Internal.Logging",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.internal.logging/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.data.sqlclient.sni.runtime",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.SNI.runtime",
+          "range": "[7.1.0, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.sni.runtime/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.extensions.caching.memory",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Extensions.Caching.Memory",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.extensions.caching.memory/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.identitymodel.jsonwebtokens",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.JsonWebTokens",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.jsonwebtokens/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.identitymodel.protocols.openidconnect",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.protocols.openidconnect/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/microsoft.sqlserver.server",
+          "@type": "PackageDependency",
+          "id": "Microsoft.SqlServer.Server",
+          "range": "[1.0.0, 2.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.sqlserver.server/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/system.configuration.configurationmanager",
+          "@type": "PackageDependency",
+          "id": "System.Configuration.ConfigurationManager",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.configuration.configurationmanager/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/system.security.cryptography.pkcs",
+          "@type": "PackageDependency",
+          "id": "System.Security.Cryptography.Pkcs",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.security.cryptography.pkcs/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net8.0/system.threading.ratelimiting",
+          "@type": "PackageDependency",
+          "id": "System.Threading.RateLimiting",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.ratelimiting/index.json"
+        }
+      ],
+      "targetFramework": "net8.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.bcl.cryptography",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.Cryptography",
+          "range": "[9.0.18, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.cryptography/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.data.sqlclient.extensions.abstractions",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.extensions.abstractions/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.data.sqlclient.internal.logging",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Internal.Logging",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.internal.logging/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.data.sqlclient.sni.runtime",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.SNI.runtime",
+          "range": "[7.1.0, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.sni.runtime/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.extensions.caching.memory",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Extensions.Caching.Memory",
+          "range": "[9.0.18, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.extensions.caching.memory/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.identitymodel.jsonwebtokens",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.JsonWebTokens",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.jsonwebtokens/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.identitymodel.protocols.openidconnect",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.protocols.openidconnect/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/microsoft.sqlserver.server",
+          "@type": "PackageDependency",
+          "id": "Microsoft.SqlServer.Server",
+          "range": "[1.0.0, 2.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.sqlserver.server/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/system.configuration.configurationmanager",
+          "@type": "PackageDependency",
+          "id": "System.Configuration.ConfigurationManager",
+          "range": "[9.0.18, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.configuration.configurationmanager/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/system.security.cryptography.pkcs",
+          "@type": "PackageDependency",
+          "id": "System.Security.Cryptography.Pkcs",
+          "range": "[9.0.18, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.security.cryptography.pkcs/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/net9.0/system.threading.ratelimiting",
+          "@type": "PackageDependency",
+          "id": "System.Threading.RateLimiting",
+          "range": "[9.0.18, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.ratelimiting/index.json"
+        }
+      ],
+      "targetFramework": "net9.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0",
+      "@type": "PackageDependencyGroup",
+      "dependencies": [
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.bcl.cryptography",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.Cryptography",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.cryptography/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.bcl.timeprovider",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Bcl.TimeProvider",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.bcl.timeprovider/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.data.sqlclient.extensions.abstractions",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.extensions.abstractions/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.data.sqlclient.internal.logging",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.Internal.Logging",
+          "range": "[7.1.1, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.internal.logging/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.data.sqlclient.sni.runtime",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Data.SqlClient.SNI.runtime",
+          "range": "[7.1.0, 8.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.data.sqlclient.sni.runtime/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.extensions.caching.memory",
+          "@type": "PackageDependency",
+          "id": "Microsoft.Extensions.Caching.Memory",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.extensions.caching.memory/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.identitymodel.jsonwebtokens",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.JsonWebTokens",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.jsonwebtokens/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.identitymodel.protocols.openidconnect",
+          "@type": "PackageDependency",
+          "id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "range": "[8.16.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.identitymodel.protocols.openidconnect/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/microsoft.sqlserver.server",
+          "@type": "PackageDependency",
+          "id": "Microsoft.SqlServer.Server",
+          "range": "[1.0.0, 2.0.0)",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/microsoft.sqlserver.server/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/system.configuration.configurationmanager",
+          "@type": "PackageDependency",
+          "id": "System.Configuration.ConfigurationManager",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.configuration.configurationmanager/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/system.security.cryptography.pkcs",
+          "@type": "PackageDependency",
+          "id": "System.Security.Cryptography.Pkcs",
+          "range": "[8.0.1, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.security.cryptography.pkcs/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/system.text.json",
+          "@type": "PackageDependency",
+          "id": "System.Text.Json",
+          "range": "[10.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.text.json/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/system.threading.channels",
+          "@type": "PackageDependency",
+          "id": "System.Threading.Channels",
+          "range": "[10.0.3, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.channels/index.json"
+        },
+        {
+          "@id": "https://api.nuget.org/v3/catalog0/data/2026.09.29.22.41.15/microsoft.data.sqlclient.7.1.1.json#dependencygroup/.netstandard2.0/system.threading.ratelimiting",
+          "@type": "PackageDependency",
+          "id": "System.Threading.RateLimiting",
+          "range": "[8.0.0, )",
+          "registration": "https://api.nuget.org/v3/registration5-semver1/system.threading.ratelimiting/index.json"
+        }
+      ],
+      "targetFramework": ".NETStandard2.0"
+    }
+  ],
+  "publishedAt": "2026-09-29T22:38:05.647+00:00",
+  "listed": true,
+  "requireLicenseAcceptance": true,
+  "minClientVersion": "2.12",
+  "packageHash": null,
+  "packageHashAlgorithm": null,
+  "iconUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlclient/7.1.1/icon",
+  "readmeUrl": "https://www.nuget.org/packages/Microsoft.Data.SqlClient/7.1.1#show-readme-container",
+  "captured_at": "2026-10-02T22:38:31.073094+00:00",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
