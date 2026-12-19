@@ -1,0 +1,56 @@
+{
+  "repo": "eclipse-csi/otterdog",
+  "commit_sha": "0c56e1e9795faba6ab9276b9a080e1e00aa7ab7d",
+  "tree_sha": "2141fd3f8e1e5b8e095d79619a8a3a725ca38d8e",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "OtterDog is a tool to manage GitHub organizations at scale using a configuration as code approach. It is actively used by the Eclipse Foundation to manage its numerous projects hosted on GitHub.",
+  "license": "EPL-2.0",
+  "license_name": "Eclipse Public License 2.0",
+  "stars": 56,
+  "watchers": 56,
+  "forks": 27,
+  "open_issues": 59,
+  "language": "Python",
+  "topics": [
+    "asyncio",
+    "configuration-as-code",
+    "github-config",
+    "python",
+    "security",
+    "supply-chain"
+  ],
+  "commit_message": "chore(sbom): publish the SBOM of the webapp image with its front-end (#981)\n\n* chore(sbom): publish the SBOM of the webapp image with its front-end\n\nThe SBOMs on sbom.eclipse.org follow the two deliverables. otterdog, the\npackage, lists only its main dependencies. otterdog-webapp is the SBOM of\nthe container image, which syft scans once publish.yml has pushed it.\n\nsyft finds neither the npm packages bundled into the assets nor the Go\nmodules compiled into the WebAssembly of the playground: the D",
+  "commit_author": {
+    "name": "sebastien.heurtematte",
+    "email": "sebastien.heurtematte@eclipse-foundation.org",
+    "date": "2026-12-18T16:47:21Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-18T16:47:21Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "faf436e316abe0b1af2cba67cde06391e451678a"
+  ],
+  "github_author_login": "heurtematte",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-18T22:41:51Z",
+  "created_at": "2024-01-17T19:00:21Z",
+  "homepage": "https://csi.eclipse.dev/otterdog/",
+  "size_kb": 28449,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-19T04:05:17.132Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
