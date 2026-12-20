@@ -1,0 +1,57 @@
+{
+  "repo": "fastify/fastify",
+  "commit_sha": "823281459d16e34e69bea3c72d013348b0a3c979",
+  "tree_sha": "30aebd0c9b22d021eea30bb427a58680972a4178",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Fast and low overhead web framework, for Node.js",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 37537,
+  "watchers": 37537,
+  "forks": 3158,
+  "open_issues": 257,
+  "language": "JavaScript",
+  "topics": [
+    "fastify",
+    "fastify-core",
+    "hacktoberfest",
+    "nodejs",
+    "performance",
+    "speed",
+    "webframework"
+  ],
+  "commit_message": "feat!: normalize body and response schema content type keys (#7388)\n\nSince #7095, the keys of `schema.body.content` are a strict allowlist:\na request whose media type is not a key gets a 415. Requests are\nmatched by their lowercase essence media type, but the keys were used\nas written, so a key such as `Application/JSON` or\n`application/json; charset=utf-8` never matched and every request to\nthe route was rejected.\n\nBody content keys are now normalized to their essence media type when\nthe route ",
+  "commit_author": {
+    "name": "Matteo Collina",
+    "email": "hello@matteocollina.com",
+    "date": "2026-12-19T17:49:17Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-19T17:49:17Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "b8fe08051b5bcc2d475b2be0906b9bf40a932ecc"
+  ],
+  "github_author_login": "mcollina",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-20T14:21:55Z",
+  "created_at": "2016-09-28T19:10:14Z",
+  "homepage": "https://www.fastify.dev",
+  "size_kb": 11320,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-20T16:20:27.484Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
