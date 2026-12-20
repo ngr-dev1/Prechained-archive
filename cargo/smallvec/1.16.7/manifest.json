@@ -1,0 +1,90 @@
+{
+  "name": "smallvec",
+  "version": "1.16.7",
+  "ecosystem": "cargo",
+  "description": "'Small vector' optimization: store up to a small number of items on the stack",
+  "license": "MIT OR Apache-2.0",
+  "checksum": "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b",
+  "features": {
+    "const_generics": [],
+    "const_new": [
+      "const_generics"
+    ],
+    "drain_filter": [],
+    "drain_keep_rest": [
+      "drain_filter"
+    ],
+    "impl_bincode": [
+      "bincode",
+      "unty"
+    ],
+    "may_dangle": [],
+    "specialization": [],
+    "union": [],
+    "write": []
+  },
+  "downloads": 449950,
+  "yanked": false,
+  "repository": "https://github.com/smallvec/smallvec",
+  "homepage": "https://smallvec.rs",
+  "keywords": [
+    "no_std",
+    "small",
+    "stack",
+    "vec",
+    "vector"
+  ],
+  "categories": [
+    "Data structures"
+  ],
+  "dependencies": [
+    {
+      "name": "bincode",
+      "requirement": "^1.0.1",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "arbitrary",
+      "requirement": "^1",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    },
+    {
+      "name": "bincode",
+      "requirement": "^2",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    },
+    {
+      "name": "malloc_size_of",
+      "requirement": "^0.1",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    },
+    {
+      "name": "serde",
+      "requirement": "^1",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    },
+    {
+      "name": "unty",
+      "requirement": "^0.0.4",
+      "kind": "normal",
+      "optional": true,
+      "default_features": false
+    }
+  ],
+  "authors": [],
+  "published_by": null,
+  "publishedAt": "2026-12-19T09:16:56.249534Z",
+  "captured_at": "2026-12-20T03:59:17.150Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
