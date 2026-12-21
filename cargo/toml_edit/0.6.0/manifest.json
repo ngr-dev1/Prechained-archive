@@ -1,0 +1,110 @@
+{
+  "name": "toml_edit",
+  "version": "0.6.0",
+  "ecosystem": "cargo",
+  "description": "Yet another format-preserving TOML parser.",
+  "license": "MIT/Apache-2.0",
+  "checksum": "b46c9238346fec3169f99251eda26e918ab71cdf382a660e46076ff1b1b16729",
+  "features": {
+    "default": [],
+    "easy": [
+      "serde"
+    ]
+  },
+  "downloads": 280823,
+  "yanked": false,
+  "repository": "https://github.com/toml-rs/toml",
+  "homepage": null,
+  "keywords": [
+    "encoding",
+    "toml"
+  ],
+  "categories": [
+    "Configuration",
+    "Encoding",
+    "Parser implementations",
+    "Parsing tools"
+  ],
+  "dependencies": [
+    {
+      "name": "combine",
+      "requirement": "^4.5.2",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "criterion",
+      "requirement": "^0.3",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "indexmap",
+      "requirement": "^1.7",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "itertools",
+      "requirement": "^0.10",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "kstring",
+      "requirement": "^1",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "pretty_assertions",
+      "requirement": "^1.0.0",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "serde_json",
+      "requirement": "^1.0.44",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "toml",
+      "requirement": "^0.5",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "toml-test-harness",
+      "requirement": "^0.3",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "serde",
+      "requirement": "^1",
+      "kind": "normal",
+      "optional": true,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 6743,
+    "login": "epage",
+    "name": "Ed Page"
+  },
+  "publishedAt": "2021-10-14T16:12:00.34218Z",
+  "captured_at": "2026-12-21T12:48:46.163Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
