@@ -1,0 +1,57 @@
+{
+  "repo": "conan-io/conan",
+  "commit_sha": "d1e8d5fe5453080db4fe36d3af9654e9cad1a087",
+  "tree_sha": "5d9fec37bdc59dcb3103a543ac99046f9257d3e4",
+  "branch": "develop2",
+  "ecosystem": "github",
+  "description": "Conan - The open-source C and C++ package manager",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 9572,
+  "watchers": 9572,
+  "forks": 1144,
+  "open_issues": 478,
+  "language": "Python",
+  "topics": [
+    "c",
+    "cmake",
+    "conan",
+    "cplusplus",
+    "cpp",
+    "multi-platform",
+    "package-manager"
+  ],
+  "commit_message": "Fix CMakeConfigDeps build context cpp_info when a package is also a requires (#20643)\n\n* Fix CMakeConfigDeps build context cpp_info when a package is also a requires\n\nWhen the same package is both a requires and a tool_requires, the\n<pkg>-TargetsBuild-<config>.cmake file was generated from the host\npackage's cpp_info. The build package could have different settings or\noptions, so its exe location, its components and its build_context=True\ncmake_file_name were lost (e.g. a host os=Windows made th",
+  "commit_author": {
+    "name": "Abril Rincón Blanco",
+    "email": "5364255+AbrilRBS@users.noreply.github.com",
+    "date": "2026-12-18T12:46:48Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-18T12:46:48Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "f4d65b5d4f1a2e4dacfc98b14b23ed34eed457fb"
+  ],
+  "github_author_login": "AbrilRBS",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "develop2",
+  "pushed_at": "2026-12-19T07:08:48Z",
+  "created_at": "2015-12-01T13:17:02Z",
+  "homepage": "https://conan.io",
+  "size_kb": 37341,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-21T02:14:21.276Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
