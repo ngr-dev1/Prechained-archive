@@ -1,0 +1,53 @@
+{
+  "repo": "dotnet/runtime",
+  "commit_sha": "09091c65dd8c7b879706b4136f539ca4269a5658",
+  "tree_sha": "2c24b0656ec89bac57dcd179bf70886728f9d468",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 18558,
+  "watchers": 18558,
+  "forks": 5864,
+  "open_issues": 8725,
+  "language": "C#",
+  "topics": [
+    "dotnet",
+    "hacktoberfest",
+    "help-wanted"
+  ],
+  "commit_message": "wasm: Reuse Locals via Graph Coloring (#138986)\n\n## Reuse Locals Via Graph Coloring\nThis PR implements local reuse in `reallocwasm.cpp` via a graph coloring\napproach. We can represent the interference graph as an adjacency matrix\nwhere each row is a VARSET_TP which represents all interfering neighbors\nfor a given tracked local. There are 4 main pieces:\n### Approach\n- `AssignABIRegisters` preserves much of the previous handling around\nassigning wasm parameter locals to JIT locals marked as `lvPar",
+  "commit_author": {
+    "name": "Adam Perlin",
+    "email": "adamp@nanosoft.com",
+    "date": "2026-12-22T22:54:57Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-22T22:54:57Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "8fdc4037b071ecec4e591df4218050eea36bb554"
+  ],
+  "github_author_login": "adamperlin",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-22T23:56:56Z",
+  "created_at": "2019-09-24T23:36:39Z",
+  "homepage": "https://docs.microsoft.com/dotnet/core/",
+  "size_kb": 1285217,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-23T00:13:41.430Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
