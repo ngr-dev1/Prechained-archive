@@ -1,0 +1,60 @@
+{
+  "repo": "ossf/best-practices-badge",
+  "commit_sha": "7d004e38f006ee33024b47073812fb4e52c2b486",
+  "tree_sha": "f3d87ff65ec13504e2aa7344030a3402d259a002",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge)",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 1396,
+  "watchers": 1396,
+  "forks": 244,
+  "open_issues": 248,
+  "language": "Ruby",
+  "topics": [
+    "badge",
+    "best-practices",
+    "floss",
+    "foss",
+    "open-source",
+    "openssf",
+    "ossf",
+    "rails",
+    "security",
+    "supply-chain"
+  ],
+  "commit_message": "Rate-limit profile updates per account and per email\n\nEvery successful profile update emails the account, and an email change\nalso emails the old and new addresses. Since email changes aren't\nconfirmed, someone could switch their address back and forth to flood\nanother person's inbox through us, and hurt our mail reputation.\n\nLimit users#update to 10 per hour per account and 5 per hour per\nsubmitted email (normalized like the login key, so case and space\nvariants share a count; updates without a",
+  "commit_author": {
+    "name": "David A. Wheeler",
+    "email": "dwheeler@dwheeler.com",
+    "date": "2026-12-23T23:54:36Z"
+  },
+  "commit_committer": {
+    "name": "David A. Wheeler",
+    "email": "dwheeler@dwheeler.com",
+    "date": "2026-12-23T23:54:36Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "a53e4f09358b14a23bb3e864a10aff49b59dc822"
+  ],
+  "github_author_login": "david-a-wheeler",
+  "github_committer_login": "david-a-wheeler",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-24T02:27:30Z",
+  "created_at": "2015-07-22T20:14:25Z",
+  "homepage": "https://www.bestpractices.dev",
+  "size_kb": 83935,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-27T18:25:01.687Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
