@@ -1,0 +1,49 @@
+{
+  "repo": "visionmedia/superagent",
+  "commit_sha": "43c529f9e58ea0f33911fad557da1fecd16db4ff",
+  "tree_sha": "a28a350889fe860b39caf864456b66502366f73b",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, and @lassjs.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 16639,
+  "watchers": 16639,
+  "forks": 1330,
+  "open_issues": 11,
+  "language": "JavaScript",
+  "topics": [],
+  "commit_message": "fix(node): handle early streamed responses and multipart length errors\n\nCapture a response that arrives while a piped request is still being written,\nthen process it through the normal response lifecycle once the stream ends.\n\nFail multipart requests before writing a partial body when FormData.getLength()\nreports a filesystem error, while retaining chunked transfer behavior for an\nunknown stream length.\n\nAdd regressions for both request paths and restore the full Node 18, 20, 22,\nand 24 CI matri",
+  "commit_author": {
+    "name": "titanism",
+    "email": "101466223+titanism@users.noreply.github.com",
+    "date": "2026-09-23T07:30:43Z"
+  },
+  "commit_committer": {
+    "name": "titanism",
+    "email": "101466223+titanism@users.noreply.github.com",
+    "date": "2026-09-23T07:30:43Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "1705a2b0e6fe51c63a16d20804433065b1835588"
+  ],
+  "github_author_login": "titanism",
+  "github_committer_login": "titanism",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-11-07T09:07:43Z",
+  "created_at": "2011-04-13T02:29:45Z",
+  "homepage": "https://forwardemail.github.io/superagent/",
+  "size_kb": 7301,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-27T17:52:18.348Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
