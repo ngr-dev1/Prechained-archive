@@ -1,0 +1,54 @@
+{
+  "repo": "ReactiveX/RxJava",
+  "commit_sha": "e8b64e2d5be640dd845fe03180c09a2290b53ccd",
+  "tree_sha": "83586b4519e156d4c4cc6c9cce077a1c9c7e79ce",
+  "branch": "4.x",
+  "ecosystem": "github",
+  "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 48123,
+  "watchers": 48123,
+  "forks": 7577,
+  "open_issues": 10,
+  "language": "Java",
+  "topics": [
+    "flow",
+    "java",
+    "reactive-streams",
+    "rxjava"
+  ],
+  "commit_message": "4.x: Reuse the race helper in the buffer completion tests (#8707)\n\nMove the boundary and timer races into their isolated test classes.\nRace the handover against completion directly, keeping the original\niteration counts and item checks. This avoids starting 96,000 threads\nand spinning a separate timer alongside the timed tests.\n\nResolves #8703\n\nCo-authored-by: Ricky Zhang <189520650+Richyyyyyyyyy@users.noreply.github.com>\nCo-authored-by: OpenAI Codex (GPT-6) <noreply@openai.com>",
+  "commit_author": {
+    "name": "Ricky Zhang",
+    "email": "richy06@foxmail.com",
+    "date": "2026-12-26T21:58:10Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-26T21:58:10Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "bc84a37a6afab3a48996032e3f0baa86a27c6c79"
+  ],
+  "github_author_login": "Richyyyyyyyyy",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "4.x",
+  "pushed_at": "2026-12-26T21:58:10Z",
+  "created_at": "2013-01-08T20:11:48Z",
+  "homepage": "https://dsc.gg/rxjava",
+  "size_kb": 188670,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-27T06:06:53.809Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
