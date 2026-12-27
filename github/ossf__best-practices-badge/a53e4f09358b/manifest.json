@@ -1,0 +1,60 @@
+{
+  "repo": "ossf/best-practices-badge",
+  "commit_sha": "a53e4f09358b14a23bb3e864a10aff49b59dc822",
+  "tree_sha": "f14c45593a949497754787868ecb18d0670e1990",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge)",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 1396,
+  "watchers": 1396,
+  "forks": 244,
+  "open_issues": 248,
+  "language": "Ruby",
+  "topics": [
+    "badge",
+    "best-practices",
+    "floss",
+    "foss",
+    "open-source",
+    "openssf",
+    "ossf",
+    "rails",
+    "security",
+    "supply-chain"
+  ],
+  "commit_message": "Look up local accounts by email only among local accounts\n\nLocal and GitHub accounts may share an email address; only local\naddresses must be unique. But signup, activation, and opening a password\nreset link looked up a user by email alone, so they could find a GitHub\naccount instead of the local one. A GitHub user who set their profile\nemail to someone else's address could then block that person's local\nsignup (it silently did nothing, yet said to check your email), and\ncould make their activat",
+  "commit_author": {
+    "name": "David A. Wheeler",
+    "email": "dwheeler@dwheeler.com",
+    "date": "2026-12-23T23:03:24Z"
+  },
+  "commit_committer": {
+    "name": "David A. Wheeler",
+    "email": "dwheeler@dwheeler.com",
+    "date": "2026-12-23T23:03:24Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "2bff3a210aadea05ff8a0ae6bc25c786605778ee"
+  ],
+  "github_author_login": "david-a-wheeler",
+  "github_committer_login": "david-a-wheeler",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-24T02:27:30Z",
+  "created_at": "2015-07-22T20:14:25Z",
+  "homepage": "https://www.bestpractices.dev",
+  "size_kb": 83935,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-27T18:25:03.219Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
