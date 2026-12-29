@@ -1,0 +1,54 @@
+{
+  "repo": "yarnpkg/berry",
+  "commit_sha": "195744d1cae6ff97a12374f0d8c1694f6b7ef8a5",
+  "tree_sha": "28dd53d00a3da02855ee2a67da497063d51a3dd0",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm",
+  "license": "BSD-2-Clause",
+  "license_name": "BSD 2-Clause \"Simplified\" License",
+  "stars": 8176,
+  "watchers": 8176,
+  "forks": 1388,
+  "open_issues": 1038,
+  "language": "TypeScript",
+  "topics": [
+    "javascript",
+    "nodejs",
+    "package-manager",
+    "yarn"
+  ],
+  "commit_message": "fix: skip the implicit node-gyp build when gypfile is false (#7328)\n\n## What's the problem this PR addresses?\n\nWhen a package has a `binding.gyp` file but no `install` script, Yarn\nruns `node-gyp rebuild` for it. npm documents [`gypfile:\nfalse`](https://docs.npmjs.com/cli/v11/configuring-npm/package-json/#gypfile)\nas the way to opt out of this, and pnpm honours it (pnpm/pnpm#14900),\nbut Yarn ignores the field.\n\n`better-sqlite3` 13.0.2 and later rely on it: they ship prebuilt\nbinaries and set `gy",
+  "commit_author": {
+    "name": "Sebastian Danielsson",
+    "email": "sebastian.danielsson@proton.me",
+    "date": "2026-12-16T05:30:30Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-16T05:30:30Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "86656ff3f69e57563886b0236b97d5ac4289a936"
+  ],
+  "github_author_login": "sebdanielsson",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-16T05:41:21Z",
+  "created_at": "2018-09-10T22:49:22Z",
+  "homepage": "https://v4.yarnpkg.com",
+  "size_kb": 2933276,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T18:45:45.705Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
