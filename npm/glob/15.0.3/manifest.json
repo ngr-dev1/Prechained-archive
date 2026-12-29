@@ -1,0 +1,71 @@
+{
+  "name": "glob",
+  "version": "15.0.3",
+  "ecosystem": "npm",
+  "description": "the correct fast glob implementation in JavaScript",
+  "license": "BlueOak-1.0.0",
+  "dependencies": {
+    "minimatch": "^11.0.12",
+    "path-scurry": "^4.1.0"
+  },
+  "devDependencies": {
+    "tshy": "^4.1.3",
+    "memfs": "^4.80.0",
+    "mkdirp": "^3.0.1",
+    "oxlint": "^1.90.0",
+    "rimraf": "^6.1.3",
+    "esbuild": "^0.28.2",
+    "typedoc": "^0.28.20",
+    "ubqtest": "^1.0.0",
+    "prettier": "^3.9.10",
+    "@types/node": "^26.6.5",
+    "oxlint-tsgolint": "^7.0.2005"
+  },
+  "peerDependencies": {},
+  "engines": {
+    "node": "20 || >=22"
+  },
+  "scripts": {
+    "install": null,
+    "preinstall": null,
+    "postinstall": null,
+    "prepare": "tshy && bash scripts/build.sh",
+    "prepublish": null,
+    "prepublishOnly": null
+  },
+  "maintainers": [
+    {
+      "name": "isaacs",
+      "email": "i@izs.me"
+    }
+  ],
+  "author": {
+    "url": "https://blog.izs.me/",
+    "name": "Isaac Z. Schlueter",
+    "email": "i@izs.me"
+  },
+  "publishedAt": "2026-12-08T18:25:55.022Z",
+  "dist": {
+    "integrity": "sha512-jS0UFLp3y/7+mmgtCmiEx/MVMXZFkDZrXXBOKwRD12dDrFCH6LAu0m1Px+irJN2ZMkS6GDpl+SWNNbujFicajg==",
+    "shasum": "caf92986b203a5bfe3fc8b71c5534308946ed86f",
+    "tarball": "https://registry.npmjs.org/glob/-/glob-15.0.3.tgz",
+    "fileCount": 72,
+    "unpackedSize": 1723354
+  },
+  "repository": {
+    "url": "git+ssh://git@github.com/isaacs/node-glob.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/isaacs/node-glob#readme",
+  "bugs": {
+    "url": "https://github.com/isaacs/node-glob/issues"
+  },
+  "keywords": [],
+  "_npmUser": {
+    "name": "GitHub Actions",
+    "email": "npm-oidc-no-reply@github.com"
+  },
+  "captured_at": "2026-12-29T16:51:49.583Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
