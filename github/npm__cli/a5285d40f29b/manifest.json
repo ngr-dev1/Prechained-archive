@@ -1,0 +1,56 @@
+{
+  "repo": "npm/cli",
+  "commit_sha": "a5285d40f29bd941de8052c6aa3776ff1b923e7f",
+  "tree_sha": "251c4665205faa626fcceb0f9c2447deeeb4f644",
+  "branch": "latest",
+  "ecosystem": "github",
+  "description": "the package manager for JavaScript",
+  "license": "NOASSERTION",
+  "license_name": "Other",
+  "stars": 10330,
+  "watchers": 10330,
+  "forks": 5200,
+  "open_issues": 986,
+  "language": "JavaScript",
+  "topics": [
+    "javascript",
+    "nodejs",
+    "npm",
+    "npm-cli",
+    "package-manager",
+    "tools"
+  ],
+  "commit_message": "docs: clarify caret ranges in npm update (#10333)\n\nFixes #3579.\n\nThe update docs show that `^0.4.0` can select `0.4.1`, but leave the\nreader to infer which range rules npm uses. Link to node-semver and\nexplain why a fully specified range behaves differently when the first\nnonzero component is the patch number.\n\nI checked the examples with a local registry on published npm 12.2.3 and\non this branch. With newer versions available, `npm update` moved\n`^0.4.0` to `0.4.1` and kept `^0.0.3` at `0.0.3`",
+  "commit_author": {
+    "name": "Yashas Gunderia",
+    "email": "68075205+ychampion@users.noreply.github.com",
+    "date": "2026-12-15T19:09:57Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-15T19:09:57Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "d60f5661cab1194e89d139c0c4e8bd4d60837b46"
+  ],
+  "github_author_login": "ychampion",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "latest",
+  "pushed_at": "2026-12-22T21:29:16Z",
+  "created_at": "2018-07-05T23:26:52Z",
+  "homepage": "https://docs.npmjs.com/cli/",
+  "size_kb": 181402,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T21:25:48.531Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
