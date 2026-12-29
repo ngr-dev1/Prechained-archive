@@ -1,0 +1,55 @@
+{
+  "repo": "pytest-dev/pytest",
+  "commit_sha": "653e9c293291b41b9681f814cdfd15bae43b9cfa",
+  "tree_sha": "0cd4405616d3e39e93cc6683697f5021171dbdc2",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 15107,
+  "watchers": 15107,
+  "forks": 3945,
+  "open_issues": 977,
+  "language": "Python",
+  "topics": [
+    "hacktoberfest",
+    "python",
+    "test",
+    "testing",
+    "unit-testing"
+  ],
+  "commit_message": "Stop wrapped-fixture unwrapping at mock-like objects (#15283)\n\nFixes #15281.\n\nCollecting a module that imports unittest.mock.call could walk an\nendless __wrapped__ chain up to the recursion limit and exhaust memory.\nStop inspect.unwrap after a fixed number of steps when looking for\nwrapped fixture definitions.\n\nAssisted-by: Claude Code (Claude Opus 5.5)",
+  "commit_author": {
+    "name": "Ronny Pfannschmidt",
+    "email": "opensource@ronnypfannschmidt.de",
+    "date": "2026-12-29T18:39:11Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-29T18:39:11Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "36b0be6509f254366dddf87de732e7c6b92e90af"
+  ],
+  "github_author_login": "RonnyPfannschmidt",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-29T18:46:46Z",
+  "created_at": "2015-06-15T20:28:27Z",
+  "homepage": "https://pytest.org",
+  "size_kb": 44626,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T19:07:07.363Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
