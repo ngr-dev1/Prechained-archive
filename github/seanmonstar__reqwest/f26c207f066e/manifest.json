@@ -1,0 +1,53 @@
+{
+  "repo": "seanmonstar/reqwest",
+  "commit_sha": "f26c207f066e48d65be09110d240bece320fcf84",
+  "tree_sha": "a75608495f1dbd7df245db3da863bd106f4e7738",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "An easy and powerful Rust HTTP Client",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 12056,
+  "watchers": 12056,
+  "forks": 1482,
+  "open_issues": 502,
+  "language": "Rust",
+  "topics": [
+    "http",
+    "http-client",
+    "rust"
+  ],
+  "commit_message": "fix(proxy): report proxy endpoint when a SOCKS proxy connection fails (#3160)\n\n#3144 wrapped connection errors from the HTTP proxy paths in ProxyError\nso that Error::proxy_url() can report the proxy endpoint, but the SOCKS\npath returned SocksProxyError::SocksConnect directly and proxy_url()\nstayed None. Route SOCKS connect errors through the same proxy_connect()\nhelper for all four schemes (socks4/socks4a/socks5/socks5h), keeping\nSocksProxyError in the chain underneath the new ProxyError layer.\n",
+  "commit_author": {
+    "name": "W",
+    "email": "184799977+waw666waw666@users.noreply.github.com",
+    "date": "2026-12-29T14:38:10Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-29T14:38:10Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "909416d9092cce90a58fb212884cfab2353f0eb4"
+  ],
+  "github_author_login": "waw666waw666",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-29T14:55:43Z",
+  "created_at": "2016-07-01T00:23:08Z",
+  "homepage": "https://docs.rs/reqwest",
+  "size_kb": 2955,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T18:36:53.127Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
