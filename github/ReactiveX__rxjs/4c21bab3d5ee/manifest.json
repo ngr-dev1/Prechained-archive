@@ -1,0 +1,52 @@
+{
+  "repo": "ReactiveX/rxjs",
+  "commit_sha": "4c21bab3d5eeb9f3bcff5717c6c10d4095139207",
+  "tree_sha": "fcfdff0ba414f4644ae026485e044dd624ae00ed",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "A reactive programming library for JavaScript",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 31750,
+  "watchers": 31750,
+  "forks": 2981,
+  "open_issues": 209,
+  "language": "TypeScript",
+  "topics": [
+    "javascript",
+    "rxjs"
+  ],
+  "commit_message": "docs: port VitePress site to master\n\nPorted onto master as a single commit so the branch can be rebase-merged.\nFolds in the package.json and pnpm-lock.yaml resolution from the earlier\nmaster merge, which keeps the new rxjs.dev-next workspace free of audit\nfindings:\n\n- override vitepress's vite to 6.4.6 (fixes vite/esbuild advisories)\n- override typedoc's minimatch to 11.0.9, with a one-line typedoc patch\n  for minimatch 11's removal of matchOne\n- trim pnpm allowBuilds to the esbuild/@parcel/watc",
+  "commit_author": {
+    "name": "Ben Lesh",
+    "email": "ben@benlesh.com",
+    "date": "2026-12-19T02:09:07Z"
+  },
+  "commit_committer": {
+    "name": "Ben Lesh",
+    "email": "ben@benlesh.com",
+    "date": "2026-12-19T04:29:12Z"
+  },
+  "commit_verified": false,
+  "commit_verification_reason": "unsigned",
+  "commit_parents": [
+    "60d632c3878d7237f2d405d9517091899d553f6d"
+  ],
+  "github_author_login": "benlesh",
+  "github_committer_login": "benlesh",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-29T15:10:12Z",
+  "created_at": "2015-03-15T06:17:10Z",
+  "homepage": "https://rxjs.dev",
+  "size_kb": 54462,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T19:19:43.595Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
