@@ -1,0 +1,133 @@
+{
+  "name": "ts-jest",
+  "version": "29.0.0-next.1",
+  "ecosystem": "npm",
+  "description": "A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript",
+  "license": "MIT",
+  "dependencies": {
+    "json5": "^2.2.1",
+    "semver": "7.x",
+    "bs-logger": "0.x",
+    "jest-util": "^29.0.0",
+    "make-error": "1.x",
+    "yargs-parser": "^21.0.1",
+    "lodash.memoize": "4.x",
+    "fast-json-stable-stringify": "2.x"
+  },
+  "devDependencies": {
+    "glob": "^8.0.3",
+    "jest": "^29.0.1",
+    "execa": "5.1.1",
+    "husky": "4.x",
+    "eslint": "^8.23.0",
+    "esbuild": "~0.15.6",
+    "js-yaml": "latest",
+    "fs-extra": "10.x",
+    "prettier": "^2.7.1",
+    "babel-jest": "^29.0.1",
+    "lodash.set": "^4.3.2",
+    "node-fetch": "^3.2.10",
+    "typescript": "~4.8.2",
+    "@jest/types": "^29.0.1",
+    "@types/node": "17.0.35",
+    "cross-spawn": "latest",
+    "lint-staged": "latest",
+    "@types/react": "18.x",
+    "@types/yargs": "latest",
+    "@types/rimraf": "^3.0.2",
+    "@types/semver": "latest",
+    "@types/js-yaml": "latest",
+    "glob-gitignore": "latest",
+    "@commitlint/cli": "17.x",
+    "@jest/transform": "^29.0.1",
+    "@types/fs-extra": "latest",
+    "lodash.camelcase": "^4.3.0",
+    "@types/lodash.set": "4.x",
+    "@types/micromatch": "4.x",
+    "@types/node-fetch": "^3.0.3",
+    "@types/babel__core": "7.x",
+    "@types/cross-spawn": "latest",
+    "eslint-plugin-jest": "latest",
+    "@types/yargs-parser": "21.x",
+    "eslint-plugin-jsdoc": "latest",
+    "eslint-plugin-import": "latest",
+    "@types/lodash.memoize": "4.x",
+    "eslint-config-prettier": "latest",
+    "eslint-plugin-prettier": "latest",
+    "@types/lodash.camelcase": "4.x",
+    "@typescript-eslint/parser": "^5.36.1",
+    "json-schema-to-typescript": "^11.0.2",
+    "@commitlint/config-angular": "^17.1.0",
+    "conventional-changelog-cli": "2.x",
+    "eslint-plugin-prefer-arrow": "latest",
+    "jest-snapshot-serializer-raw": "^1.2.0",
+    "@typescript-eslint/eslint-plugin": "^5.36.1"
+  },
+  "peerDependencies": {
+    "jest": "^29.0.0",
+    "babel-jest": "^29.0.0",
+    "typescript": ">=4.3",
+    "@babel/core": ">=7.0.0-beta.0 <8",
+    "@jest/types": "^29.0.0"
+  },
+  "engines": {
+    "node": "^14.15.0 || ^16.10.0 || >=18.0.0"
+  },
+  "scripts": {
+    "install": null,
+    "preinstall": null,
+    "postinstall": null,
+    "prepare": "npm run build",
+    "prepublish": null,
+    "prepublishOnly": "npm run test"
+  },
+  "maintainers": [
+    {
+      "name": "kul",
+      "email": "kulshekhar+npm@gmail.com"
+    },
+    {
+      "name": "anhpnnd",
+      "email": "anhpnnd@gmail.com"
+    },
+    {
+      "name": "tsjest",
+      "email": "kulshekhar+tsjest@gmail.com"
+    }
+  ],
+  "author": {
+    "url": "https://github.com/kulshekhar",
+    "name": "Kulshekhar Kabra",
+    "email": "kulshekhar@users.noreply.github.com"
+  },
+  "publishedAt": "2022-09-02T08:19:40.255Z",
+  "dist": {
+    "integrity": "sha512-bVo2GDuJiV+cWEYB72tdz2Ips4JDKa04bcKikPULxxUHT4fsoY1zB2zvsrJym18qrFpXyVrIdgJFLfEx2YTkbg==",
+    "shasum": "bfd6c190f1eb30ce2e9408f6c3309784ccf96349",
+    "tarball": "https://registry.npmjs.org/ts-jest/-/ts-jest-29.0.0-next.1.tgz",
+    "fileCount": 92,
+    "unpackedSize": 266044
+  },
+  "repository": {
+    "url": "git+https://github.com/kulshekhar/ts-jest.git",
+    "type": "git"
+  },
+  "homepage": "https://kulshekhar.github.io/ts-jest",
+  "bugs": {
+    "url": "https://github.com/kulshekhar/ts-jest/issues"
+  },
+  "keywords": [
+    "jest",
+    "typescript",
+    "sourcemap",
+    "react",
+    "testing"
+  ],
+  "_npmUser": {
+    "name": "kul",
+    "email": "kulshekhar+npm@gmail.com"
+  },
+  "captured_at": "2026-12-29T04:34:31.846Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
