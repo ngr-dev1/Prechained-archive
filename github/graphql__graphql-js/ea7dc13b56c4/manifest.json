@@ -1,0 +1,52 @@
+{
+  "repo": "graphql/graphql-js",
+  "commit_sha": "ea7dc13b56c43760c63caef88501bbfd7e5f6ef9",
+  "tree_sha": "334a5e246169e0d2f84db78acbd2f6b31b9e92ec",
+  "branch": "17.x.x",
+  "ecosystem": "github",
+  "description": "A reference implementation of GraphQL for JavaScript",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 20381,
+  "watchers": 20381,
+  "forks": 2098,
+  "open_issues": 116,
+  "language": "TypeScript",
+  "topics": [
+    "graphql",
+    "graphql-js"
+  ],
+  "commit_message": "fix(valueFromAST): apply defaults defined with \"default\" (#5167)\n\nIn v17, `valueFromAST()` ignores input field defaults that come from\nSDL, introspection or the new `default` option.\n\n```js\nconst schema = buildSchema(`\n  input I { a: Int! = 5, b: String = \"x\", c: Int }\n  type Query { f(i: I): Int }\n`);\nvalueFromAST(parseValue('{ c: 1 }'), schema.getType('I'));\n// before: undefined\n// after:  { a: 5, b: 'x', c: 1 }, the same as coerceInputLiteral()\n```\n\nWhen only nullable fields have a default, t",
+  "commit_author": {
+    "name": "Nguyen Thanh Loc",
+    "email": "145242965+loocnguyn@users.noreply.github.com",
+    "date": "2026-12-28T20:56:49Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-28T20:56:49Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "bfd44eea7b7b8b0fff6c4b7ee5545dd3926d148a"
+  ],
+  "github_author_login": "loocnguyn",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "17.x.x",
+  "pushed_at": "2026-12-29T13:27:53Z",
+  "created_at": "2015-06-30T12:16:50Z",
+  "homepage": "http://graphql.org/graphql-js/",
+  "size_kb": 39226,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T18:06:06.938Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
