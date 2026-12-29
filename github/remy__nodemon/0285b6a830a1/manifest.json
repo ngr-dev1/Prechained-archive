@@ -1,0 +1,53 @@
+{
+  "repo": "remy/nodemon",
+  "commit_sha": "0285b6a830a13b4b9b10e26a5c44e6dad31340c3",
+  "tree_sha": "d7e793f0a38cd24102c21b4ec7a9fd27e2b69837",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Monitor for any changes in your node.js application and automatically restart the server - perfect for development",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 26652,
+  "watchers": 26652,
+  "forks": 1736,
+  "open_issues": 15,
+  "language": "JavaScript",
+  "topics": [
+    "node",
+    "nodemon",
+    "watch"
+  ],
+  "commit_message": "fix: bump minimatch to ^11.0.1 to fix CVE-2026-118764 (#2293)\n\nAlso validated against the nodemon code and there's no change the function signature and no change to the usage. There's a tiny edge case in the use of user-based ignore or watch patterns that the minimatch docs outline: \n\n> extglob cases: !(...) next to dotfiles, unclosed ?(, a / inside @(a|b/c), and empty path segments.\n\nThis seems small enough to warrant the patch release.",
+  "commit_author": {
+    "name": "Srinu desetti",
+    "email": "159899608+webdevelopersrinu@users.noreply.github.com",
+    "date": "2026-12-28T22:52:58Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-28T22:52:58Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "df00a4e463547383a4c1c5eaab280f395d439c23"
+  ],
+  "github_author_login": "webdevelopersrinu",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-28T22:55:44Z",
+  "created_at": "2010-10-03T12:50:52Z",
+  "homepage": "http://nodemon.io/",
+  "size_kb": 3109,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T18:41:25.594Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
