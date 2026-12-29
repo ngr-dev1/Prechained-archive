@@ -1,0 +1,56 @@
+{
+  "repo": "facebook/react",
+  "commit_sha": "289b9c1c00a5e00710afb8ca9c95e536e8c2b5d1",
+  "tree_sha": "ec836f71dbd9cfe73a555211d8b1c6dc1575134c",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "The library for web and native user interfaces.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 251695,
+  "watchers": 251695,
+  "forks": 51934,
+  "open_issues": 1824,
+  "language": "JavaScript",
+  "topics": [
+    "declarative",
+    "frontend",
+    "javascript",
+    "library",
+    "react",
+    "ui"
+  ],
+  "commit_message": "[DOM] Remove the IE9 fallback to event.srcElement (#38916)\n\n## Summary\n\nReact brought back the fallback to `event.srcElement` in #12976 after [a\nreport about number inputs in\nIE9](https://github.com/react/react/issues/12506). In some cases React\nended up with `window` as the target of a change event. React dropped\nsupport for IE in React 18 so we can remove that workaround now.\n\nThe change still falls back to `window` for events without a target and\nhandle SVG `<use>` elements and text nodes the",
+  "commit_author": {
+    "name": "Christoph Nakazawa",
+    "email": "cnakazawa@cloudflare.com",
+    "date": "2026-12-24T05:17:00Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-24T05:17:00Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "dafdbf657cefa80ca8aac9979afdc2301773602e"
+  ],
+  "github_author_login": "cpojer",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-28T18:18:12Z",
+  "created_at": "2013-05-24T16:15:54Z",
+  "homepage": "https://react.dev",
+  "size_kb": 1185936,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-29T22:23:07.844Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
