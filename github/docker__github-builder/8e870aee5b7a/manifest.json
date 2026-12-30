@@ -1,0 +1,61 @@
+{
+  "repo": "docker/github-builder",
+  "commit_sha": "8e870aee5b7add9c31a8b33526a2ef1e31555ebf",
+  "tree_sha": "55667884bd7190551838b9c5c897ccb249d486a5",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Official Docker-maintained reusable GitHub Actions workflows to securely build container images",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 98,
+  "watchers": 98,
+  "forks": 31,
+  "open_issues": 27,
+  "language": null,
+  "topics": [
+    "buildkit",
+    "buildx",
+    "docker",
+    "github-actions",
+    "github-actions-docker",
+    "reusable-workflows",
+    "sbom",
+    "security",
+    "security-hardening",
+    "slsa",
+    "slsa-provenance"
+  ],
+  "commit_message": "build/bake: use Util.defaultPlatform() for image attestation verification\n\nRuntime 0.112.0 removed the OCI module and moved defaultPlatform() to Util.\nUpdate build and bake so verification can load the runtime again.\n\nSigned-off-by: CrazyMax <1951866+crazy-max@users.noreply.github.com>",
+  "commit_author": {
+    "name": "CrazyMax",
+    "email": "1951866+crazy-max@users.noreply.github.com",
+    "date": "2026-12-16T10:59:08Z"
+  },
+  "commit_committer": {
+    "name": "CrazyMax",
+    "email": "1951866+crazy-max@users.noreply.github.com",
+    "date": "2026-12-16T10:59:19Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "7b12fbe30610bda35780dbae8e12f9f3cba97b35"
+  ],
+  "github_author_login": "crazy-max",
+  "github_committer_login": "crazy-max",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-16T14:55:18Z",
+  "created_at": "2025-08-18T11:44:56Z",
+  "homepage": "https://docs.docker.com/build/ci/github-actions/github-builder/",
+  "size_kb": 1201,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-30T03:36:15.005Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
