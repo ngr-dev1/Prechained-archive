@@ -1,0 +1,60 @@
+{
+  "repo": "cheeriojs/cheerio",
+  "commit_sha": "9243a90863b3d93d1a15727d6eb3087fc8c17d6c",
+  "tree_sha": "6ed7bc2326e67501246ca29d39712e6c439e02d3",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 30575,
+  "watchers": 30575,
+  "forks": 1791,
+  "open_issues": 81,
+  "language": "TypeScript",
+  "topics": [
+    "cheerio",
+    "dom",
+    "hacktoberfest",
+    "html",
+    "htmlparser",
+    "htmlparser2",
+    "jquery",
+    "parser",
+    "scraper",
+    "selector"
+  ],
+  "commit_message": "fix(attributes): resolve href and src on six more HTML elements (#5385)\n\n`prop('href')` and `prop('src')` resolve the attribute against the `baseURI` option, but only on `a` and `link` (`href`) and `img`, `iframe`, `audio`, `video` and `source` (`src`). The DOM also reflects `href` on `area` and `base`, and `src` on `script`, `embed`, `track` and `input`. On those, `prop()` returned the raw attribute, so the same call gave an absolute URL on an `<a>` and a relative one on a `<script>`:\n\n```js\nco",
+  "commit_author": {
+    "name": "Vojta Holeš",
+    "email": "vojtisprime@gmail.com",
+    "date": "2026-12-29T16:40:09Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-29T16:40:09Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "77f5d6eac23ea0389dc357f5e4274544673baed4"
+  ],
+  "github_author_login": "vojtisprime11",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-30T00:37:22Z",
+  "created_at": "2011-10-09T04:23:20Z",
+  "homepage": "https://cheerio.js.org",
+  "size_kb": 24656,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-30T03:02:42.260Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
