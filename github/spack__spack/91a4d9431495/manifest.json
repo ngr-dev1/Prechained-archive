@@ -1,0 +1,61 @@
+{
+  "repo": "spack/spack",
+  "commit_sha": "91a4d9431495eeca562ec4cbb4590b8c3220724c",
+  "tree_sha": "6b283b42c5e119ea97099c842a69a74a2fea13db",
+  "branch": "develop",
+  "ecosystem": "github",
+  "description": "A flexible package manager that supports multiple versions, configurations, platforms, and compilers.",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 5201,
+  "watchers": 5201,
+  "forks": 2505,
+  "open_issues": 1113,
+  "language": "Python",
+  "topics": [
+    "build-tools",
+    "hpc",
+    "hpsf",
+    "linux",
+    "macos",
+    "package-manager",
+    "python",
+    "radiuss",
+    "scientific-computing",
+    "spack",
+    "windows"
+  ],
+  "commit_message": "buildcache update-index: speed up views of large environments (#53534)\n\nWhen building a view, `update-index` looked up each spec in the\nenvironments by its hash. Each lookup walked the environments'\ndependency graphs from the start until it found a match, so thousands of\nspecs meant thousands of traversals. This got slower as the number and\nsize of the environments grew.\n\nIndex the environments' specs by hash once instead. The resulting view\nis the same.\n\nTiming with real CI lockfiles and a loca",
+  "commit_author": {
+    "name": "Zack Galbreath",
+    "email": "zack.galbreath@kitware.com",
+    "date": "2026-12-23T21:15:10Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-23T21:15:10Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "eb4beb0a43a6ffc949deb9dde184d9f23375520e"
+  ],
+  "github_author_login": "zackgalbreath",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "develop",
+  "pushed_at": "2026-12-29T17:55:42Z",
+  "created_at": "2014-01-08T09:22:12Z",
+  "homepage": "https://spack.io",
+  "size_kb": 247274,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-30T00:53:42.421Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
