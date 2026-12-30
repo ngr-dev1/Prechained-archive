@@ -1,0 +1,63 @@
+{
+  "repo": "labstack/echo",
+  "commit_sha": "d54fac44c4a53f90fe77cdc3b93a6d081ae760bc",
+  "tree_sha": "5efe2e1e69fa49a3f7ef6ccfb9ca525641a9225a",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "High performance, minimalist Go web framework",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 32930,
+  "watchers": 32930,
+  "forks": 2491,
+  "open_issues": 123,
+  "language": "Go",
+  "topics": [
+    "echo",
+    "go",
+    "http2",
+    "https",
+    "labstack-echo",
+    "letsencrypt",
+    "micro-framework",
+    "microservice",
+    "middleware",
+    "ssl",
+    "web",
+    "web-framework",
+    "websocket"
+  ],
+  "commit_message": "fix: report io.ErrShortWrite when response writes are truncated (#3259)\n\nContext.JSON and Context.JSONP dropped the byte count of the JSON payload\nwrite because encoding/json discards it, so a ResponseWriter that accepted\nfewer bytes with a nil error produced a truncated response and the helper\nreturned nil. The bare writes in Blob, XMLBlob and JSONPBlob had the same\ngap.\n\nThe payload is now checked inside delayedStatusWriter.Write and\njsonpResponseWriter.Write, the writers the JSON paths alread",
+  "commit_author": {
+    "name": "CJstate",
+    "email": "142857225+CJstate@users.noreply.github.com",
+    "date": "2026-12-20T16:46:46Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-20T16:46:46Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "fa5140d9ac83d21c50140cde766f99378cb55b81"
+  ],
+  "github_author_login": "CJstate",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-20T16:50:42Z",
+  "created_at": "2015-03-01T17:43:01Z",
+  "homepage": "https://echo.labstack.com",
+  "size_kb": 7106,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-30T16:40:38.435Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
