@@ -1,0 +1,58 @@
+{
+  "repo": "pnpm/pnpm",
+  "commit_sha": "8c022fb6cc5a90b6a34ce36ed3d89245ac83bf44",
+  "tree_sha": "725041d34cff84a0d0327e4f9db05aea92a59ebc",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Fast, disk space efficient package manager",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 37396,
+  "watchers": 37396,
+  "forks": 2073,
+  "open_issues": 10,
+  "language": "Rust",
+  "topics": [
+    "dependency-manager",
+    "install",
+    "javascript",
+    "modules",
+    "node",
+    "nodejs",
+    "npm",
+    "package-manager"
+  ],
+  "commit_message": "feat(audit): support `audit.unused` (#19502)\n\nProjects can use `audit.unused: warn` to find stale entries in\n`audit.ignore` before deciding whether to remove them. Both `pnpm audit`\nand `pnpm audit --fix` send the warning to stderr, keeping JSON output\nparseable. The default is `ignore`. With `prune`, only `--fix` removes\nentries.\n\nEach configuration source sets one policy. `audit.unused` takes\nprecedence over the deprecated `audit.ignorePrune` in the same source.\nThe resolved configuration keep",
+  "commit_author": {
+    "name": "Zoltan Kochan",
+    "email": "z@kochan.io",
+    "date": "2026-12-31T00:18:00Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-31T00:18:00Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "f868dd141bab8e3ce82bcca7941389dbf0afa389"
+  ],
+  "github_author_login": "zkochan",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-31T01:45:35Z",
+  "created_at": "2016-01-28T07:40:43Z",
+  "homepage": "https://pnpm.io",
+  "size_kb": 342266,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T05:38:04.222Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
