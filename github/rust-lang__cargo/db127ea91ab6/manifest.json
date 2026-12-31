@@ -1,0 +1,54 @@
+{
+  "repo": "rust-lang/cargo",
+  "commit_sha": "db127ea91ab69ccd8b8c8f76e000b2dd1e3d4f7f",
+  "tree_sha": "3aa86aa45bfa90fd81c8e887c7f2cac30dd2b15e",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "The Rust package manager",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 16017,
+  "watchers": 16017,
+  "forks": 3287,
+  "open_issues": 1771,
+  "language": "Rust",
+  "topics": [
+    "cargo",
+    "package-manager",
+    "rust"
+  ],
+  "commit_message": "Refactor: reuse match mode for --precise (#18006)\n\n### What does this PR try to resolve?\n\nRight now, we locally calculate a match mode in a couple places when\nhandling a `--precise` update that are redundant with the already\ncomputed match mode. This hurts local readability and also makes adding\nmore match modes in the future more complicated since all the different\nplaces need updating.\n\nThis is particularly relevant with the addition of `-Z-registry-overlay`\nwhich adds a new match mode.\n\nTrack",
+  "commit_author": {
+    "name": "rust-triage[bot]",
+    "email": "63195022+rust-triage[bot]@users.noreply.github.com",
+    "date": "2026-12-30T17:58:55Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-30T17:58:55Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "73d05cd19250cb0130c8d0beea46838cdfcea62a",
+    "80e117bab60dd07b30f9cb8d9213e1bfb2a8c342"
+  ],
+  "github_author_login": "rust-triage[bot]",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-30T18:28:19Z",
+  "created_at": "2014-03-04T23:20:42Z",
+  "homepage": "https://doc.rust-lang.org/cargo",
+  "size_kb": 78675,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T01:08:41.032Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
