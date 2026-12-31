@@ -1,0 +1,53 @@
+{
+  "repo": "dotnet/runtime",
+  "commit_sha": "f5f29979c2141f1ee2dacda4b291739ae82f7e86",
+  "tree_sha": "412388cf5ddabd36eada6971013a06a331211f29",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 18569,
+  "watchers": 18569,
+  "forks": 5882,
+  "open_issues": 8946,
+  "language": "C#",
+  "topics": [
+    "dotnet",
+    "hacktoberfest",
+    "help-wanted"
+  ],
+  "commit_message": "Fix JIT fallback to MinOpts and config hash over-read found by valgrind (#140016)\n\n**JIT fallback to MinOpts (x64):** `genCodeIndirAddrNeedsReloc` returned\nfalse for any address that fits in 32 bits, without checking the reloc\nhint. When the hint is `RELATIVE32`, the emitter doesn't allow the\nzero-relative encoding and hits `noway_assert(genAddrRelocTypeHint(addr)\n!= RELATIVE32)`. Both are true when libcoreclr is mapped below 2GB, as\nit is under valgrind. The JIT then retried the method with Min",
+  "commit_author": {
+    "name": "Adeel Mujahid",
+    "email": "3840695+am11@users.noreply.github.com",
+    "date": "2026-12-31T05:16:24Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-31T05:16:24Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "32dfc04b763aa708783de7a020cae9a4b5b0f51f"
+  ],
+  "github_author_login": "am11",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-31T14:59:02Z",
+  "created_at": "2019-09-24T23:36:39Z",
+  "homepage": "https://docs.microsoft.com/dotnet/core/",
+  "size_kb": 1285683,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T15:01:55.730Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
