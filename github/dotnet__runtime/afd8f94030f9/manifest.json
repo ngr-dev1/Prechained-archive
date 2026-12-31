@@ -1,0 +1,53 @@
+{
+  "repo": "dotnet/runtime",
+  "commit_sha": "afd8f94030f9c9f89dea9db6b4f32f6c1b7280f8",
+  "tree_sha": "ed1aaa72efea7880220e575701973334ccf66a91",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 18569,
+  "watchers": 18569,
+  "forks": 5882,
+  "open_issues": 8944,
+  "language": "C#",
+  "topics": [
+    "dotnet",
+    "hacktoberfest",
+    "help-wanted"
+  ],
+  "commit_message": "Avoid OOM in Task.AddExceptionsForCompletedTask during stress runs (#136268) (#139905)\n\nFixes #136268.\n\nIn Windows x86 CoreCLR CI runs,\nSystem.Threading.Tasks.Tests.TaskContinueWithTests.RunContinueWithStressTestsNoState\nwas failing with System.OutOfMemoryException inside\nStringBuilder.ToString().\n\n### Root Cause\nWhen waiting on a large number of tasks (e.g., 5,000–10,000+ canceled\ncontinuation tasks in stress tests), Task.WaitAllCore iterates over all\ntasks and calls Task.AddExceptionsForComple",
+  "commit_author": {
+    "name": "Omid Zaferi",
+    "email": "40212922+omid-io@users.noreply.github.com",
+    "date": "2026-12-31T08:09:30Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-31T08:09:30Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "647dd06464e089a779936380bdf4b6e7a37ef0be"
+  ],
+  "github_author_login": "omid-io",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-31T13:32:26Z",
+  "created_at": "2019-09-24T23:36:39Z",
+  "homepage": "https://docs.microsoft.com/dotnet/core/",
+  "size_kb": 1285683,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T13:44:46.452Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
