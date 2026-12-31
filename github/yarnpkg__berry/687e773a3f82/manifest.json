@@ -1,0 +1,54 @@
+{
+  "repo": "yarnpkg/berry",
+  "commit_sha": "687e773a3f82444abbca2011819c2656585ef904",
+  "tree_sha": "6b4ac1d4cce0c983869f3fa23892a39e244d194f",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm",
+  "license": "BSD-2-Clause",
+  "license_name": "BSD 2-Clause \"Simplified\" License",
+  "stars": 8172,
+  "watchers": 8172,
+  "forks": 1390,
+  "open_issues": 1043,
+  "language": "TypeScript",
+  "topics": [
+    "javascript",
+    "nodejs",
+    "package-manager",
+    "yarn"
+  ],
+  "commit_message": "fix(nm): replace the hardlinks store index atomically (#7379)\n\n## What's the problem this PR addresses?\n\nWith `nmMode: hardlinks-global`, concurrent installs that rewrite the\nsame store index can fail. The linker deletes the index with\n`removePromise` before writing a new one, and when two installs pass its\nexists-check at the same time, the second `unlink` fails:\n\n```\nENOENT: no such file or directory, unlink '…/.yarn/global/store/v1/15/9cdd0a92….json'\n```\n\nThis happens when several projects sh",
+  "commit_author": {
+    "name": "Ryan Tsao",
+    "email": "ryan.j.tsao@gmail.com",
+    "date": "2026-12-11T20:46:54Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-11T20:46:54Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "b2bd5beafa575306b87ad21617b1850aca65daf1"
+  ],
+  "github_author_login": "rtsao",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2026-12-16T05:41:21Z",
+  "created_at": "2018-09-10T22:49:22Z",
+  "homepage": "https://v4.yarnpkg.com",
+  "size_kb": 2933276,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T11:13:01.105Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
