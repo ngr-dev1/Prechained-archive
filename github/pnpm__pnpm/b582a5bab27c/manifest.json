@@ -1,0 +1,58 @@
+{
+  "repo": "pnpm/pnpm",
+  "commit_sha": "b582a5bab27c39d9d89f806f2ccdc54ae27b5426",
+  "tree_sha": "bdea5fb7f1139b4f2269dbe4553ae941830769fc",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Fast, disk space efficient package manager",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 37396,
+  "watchers": 37396,
+  "forks": 2073,
+  "open_issues": 10,
+  "language": "Rust",
+  "topics": [
+    "dependency-manager",
+    "install",
+    "javascript",
+    "modules",
+    "node",
+    "nodejs",
+    "npm",
+    "package-manager"
+  ],
+  "commit_message": "test(cli): recheck child exit at the prompt deadline (#19513)\n\nFollow-up to pnpm/pnpm#19501. A child can exit before the 60-second\ndeadline while the last `select` call returns after it. The prompt\nhelper would raise `TimeoutError` without checking the child again,\nlosing its status and final diagnostic.\n\nPoll the child before deciding whether the command timed out. Once it\nexits, drain available output without blocking. Limit that drain to one\nsecond in case a descendant keeps writing.\n\nThe reg",
+  "commit_author": {
+    "name": "Zoltan Kochan",
+    "email": "z@kochan.io",
+    "date": "2026-12-31T00:28:36Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-31T00:28:36Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "8c022fb6cc5a90b6a34ce36ed3d89245ac83bf44"
+  ],
+  "github_author_login": "zkochan",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-31T01:45:35Z",
+  "created_at": "2016-01-28T07:40:43Z",
+  "homepage": "https://pnpm.io",
+  "size_kb": 342266,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T05:38:02.666Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
