@@ -1,0 +1,54 @@
+{
+  "repo": "mindersec/minder",
+  "commit_sha": "354db159ef24178b8943998455d5af9c194e1366",
+  "tree_sha": "90db6e4375f208aac9246aae7167d277a061bad2",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Software Supply Chain Security Platform",
+  "license": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "stars": 458,
+  "watchers": 458,
+  "forks": 229,
+  "open_issues": 159,
+  "language": "Go",
+  "topics": [
+    "security",
+    "software-supply-chain",
+    "software-supply-chain-security",
+    "supply-chain"
+  ],
+  "commit_message": "Match invitation emails without regard to case (#7781)\n\n* Match invitation emails without regard to case\n\nKeycloak stores emails in lowercase, so invitations created with\nmixed case were not found by list and role commands. Compare emails\ncase-insensitively in the SQL queries, lowercase them on create and\nupdate, and use EqualFold in the self-update check.\n\nFixes #7590\n\n🤖 Generated with Freebuff\nCo-Authored-By: Freebuff <noreply@freebuff.com>\n\n* Return a user-visible error for duplicate case-va",
+  "commit_author": {
+    "name": "Arnav Arya",
+    "email": "arnavarya2004@gmail.com",
+    "date": "2026-12-31T19:11:14Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-31T19:11:14Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "fe4c0255ab22069ea606924d936824364bf0bf5f"
+  ],
+  "github_author_login": "arnavarya001",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-31T19:11:14Z",
+  "created_at": "2023-04-05T16:47:15Z",
+  "homepage": "https://mindersec.dev/",
+  "size_kb": 191081,
+  "has_wiki": true,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2026-12-31T20:35:43.431Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
