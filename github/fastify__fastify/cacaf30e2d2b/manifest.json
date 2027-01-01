@@ -1,0 +1,57 @@
+{
+  "repo": "fastify/fastify",
+  "commit_sha": "cacaf30e2d2b7e476baa06760ccf9aea4cd1d49a",
+  "tree_sha": "162fac0200f1ca898cc645228a0a0bd2bcd780d6",
+  "branch": "main",
+  "ecosystem": "github",
+  "description": "Fast and low overhead web framework, for Node.js",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 37575,
+  "watchers": 37575,
+  "forks": 3135,
+  "open_issues": 332,
+  "language": "JavaScript",
+  "topics": [
+    "fastify",
+    "fastify-core",
+    "hacktoberfest",
+    "nodejs",
+    "performance",
+    "speed",
+    "webframework"
+  ],
+  "commit_message": "fix(route): bind the route errorHandler to the Fastify instance (#7470)\n\nsetErrorHandler() binds its handler to the instance, and the route\nhandler and route hooks get the instance as `this` too. The route-level\nerrorHandler was passed on unbound, so `this` was undefined inside it,\nalthough the types declare `this: FastifyInstance`.",
+  "commit_author": {
+    "name": "Toma Stefan Ionescu",
+    "email": "159773018+tomaionescu@users.noreply.github.com",
+    "date": "2026-12-28T14:36:09Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-28T14:36:09Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "0d9b07e6d91adb91012ca4dbbb77344404cb6565"
+  ],
+  "github_author_login": "tomaionescu",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "main",
+  "pushed_at": "2026-12-28T14:57:13Z",
+  "created_at": "2016-09-28T19:10:14Z",
+  "homepage": "https://www.fastify.dev",
+  "size_kb": 11464,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2027-01-01T10:13:43.367Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
