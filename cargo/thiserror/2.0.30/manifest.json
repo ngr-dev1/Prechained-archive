@@ -1,0 +1,74 @@
+{
+  "name": "thiserror",
+  "version": "2.0.30",
+  "ecosystem": "cargo",
+  "description": "derive(Error)",
+  "license": "MIT OR Apache-2.0",
+  "checksum": "e72bd5725cd8a3a56d81a92de131c7ee547b4197a9936e3002faa58f2ab4fbf9",
+  "features": {
+    "default": [
+      "std"
+    ],
+    "std": []
+  },
+  "downloads": 458741,
+  "yanked": false,
+  "repository": "https://github.com/dtolnay/thiserror",
+  "homepage": null,
+  "keywords": [
+    "derive",
+    "error",
+    "error-handling"
+  ],
+  "categories": [
+    "No standard library",
+    "Rust patterns"
+  ],
+  "dependencies": [
+    {
+      "name": "anyhow",
+      "requirement": "^1.0.73",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "ref-cast",
+      "requirement": "^1.0.18",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "rustversion",
+      "requirement": "^1.0.13",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "thiserror-impl",
+      "requirement": "=2.0.30",
+      "kind": "normal",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "trybuild",
+      "requirement": "^1.0.125",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 3618,
+    "login": "dtolnay",
+    "name": "David Tolnay"
+  },
+  "publishedAt": "2027-01-01T00:15:51.912192Z",
+  "captured_at": "2027-01-02T03:34:03.437Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
