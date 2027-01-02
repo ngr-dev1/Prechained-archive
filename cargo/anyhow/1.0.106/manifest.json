@@ -1,0 +1,74 @@
+{
+  "name": "anyhow",
+  "version": "1.0.106",
+  "ecosystem": "cargo",
+  "description": "Flexible concrete Error type built on std::error::Error",
+  "license": "MIT OR Apache-2.0",
+  "checksum": "a5b13bfb3f64e9155c470b8d0b16e1dd2d18bb800d6733af3e0eb9815c32edc2",
+  "features": {
+    "backtrace": [],
+    "default": [
+      "std"
+    ],
+    "std": []
+  },
+  "downloads": 330844,
+  "yanked": false,
+  "repository": "https://github.com/dtolnay/anyhow",
+  "homepage": null,
+  "keywords": [
+    "error",
+    "error-handling"
+  ],
+  "categories": [
+    "No standard library",
+    "Rust patterns"
+  ],
+  "dependencies": [
+    {
+      "name": "futures",
+      "requirement": "^0.3",
+      "kind": "dev",
+      "optional": false,
+      "default_features": false
+    },
+    {
+      "name": "rustversion",
+      "requirement": "^1.0.6",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "syn",
+      "requirement": "^3",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "thiserror",
+      "requirement": "^2",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    },
+    {
+      "name": "trybuild",
+      "requirement": "^1.0.125",
+      "kind": "dev",
+      "optional": false,
+      "default_features": true
+    }
+  ],
+  "authors": [],
+  "published_by": {
+    "id": 3618,
+    "login": "dtolnay",
+    "name": "David Tolnay"
+  },
+  "publishedAt": "2027-01-01T04:25:49.989897Z",
+  "captured_at": "2027-01-02T02:34:25.133Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
