@@ -1,0 +1,56 @@
+{
+  "repo": "chartjs/Chart.js",
+  "commit_sha": "bcb1ad0098e9c29f34e56f8ecd8a482f0c488db9",
+  "tree_sha": "481c3902a8113f733c77227e2665501c9ae9e607",
+  "branch": "master",
+  "ecosystem": "github",
+  "description": "Simple HTML5 Charts using the <canvas> tag",
+  "license": "MIT",
+  "license_name": "MIT License",
+  "stars": 67936,
+  "watchers": 67936,
+  "forks": 12125,
+  "open_issues": 546,
+  "language": "JavaScript",
+  "topics": [
+    "canvas",
+    "chart",
+    "graph",
+    "html5",
+    "html5-charts",
+    "javascript"
+  ],
+  "commit_message": "fix: measure labels that name Object.prototype members (#12822)\n\n* fix: measure labels that name Object.prototype members\n\nThe text width caches are plain objects keyed by label text, so a label\nlike 'constructor', 'toString' or '__proto__' read the inherited\nObject.prototype member instead of a cached width. The truthy inherited\nvalue skipped measureText and the label was laid out with width 0.\n\nOnly an own entry counts as a cached width now, and the caches are\nnull-prototype objects so '__prot",
+  "commit_author": {
+    "name": "W",
+    "email": "184799977+waw666waw666@users.noreply.github.com",
+    "date": "2027-01-01T14:17:19Z"
+  },
+  "commit_committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2027-01-01T14:17:19Z"
+  },
+  "commit_verified": true,
+  "commit_verification_reason": "valid",
+  "commit_parents": [
+    "1061a0e35f157532452f7175b9c59179b3174cde"
+  ],
+  "github_author_login": "waw666waw666",
+  "github_committer_login": "web-flow",
+  "archived": false,
+  "disabled": false,
+  "visibility": "public",
+  "default_branch": "master",
+  "pushed_at": "2027-01-02T02:21:30Z",
+  "created_at": "2013-03-17T23:56:36Z",
+  "homepage": "https://www.chartjs.org/",
+  "size_kb": 46122,
+  "has_wiki": false,
+  "has_issues": true,
+  "is_fork": false,
+  "parent_repo": null,
+  "captured_at": "2027-01-02T02:34:27.290Z",
+  "captured_by": "prechained.com",
+  "crawler_sha384": "f3c35ee1fdae6dda01000332525013832c62cb6991a4349ec6899d93d67321ac0b56442965736ae0fcb17f6c210c16da"
+}
