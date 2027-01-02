@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Prechained — Verify a Receipt</title>
+<!-- Dynamic OG image — shows package, BTC block, and SHA-384 when shared -->
+<meta property="og:title" content="Prechained — Cryptographic Supply Chain Verification"/>
+<meta property="og:description" content="Independently verify any package receipt. SHA-384 fingerprint, cryptographically recorded."/>
+<meta property="og:image" id="og-image-meta" content="https://prechained.com/.netlify/functions/og-image"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Prechained — Supply Chain Receipt"/>
+<meta name="twitter:description" content="SHA-384 fingerprinted. Cryptographically recorded before it happened."/>
+<meta name="twitter:image" id="twitter-image-meta" content="https://prechained.com/.netlify/functions/og-image"/>
+<script>
+  // Set OG image URL dynamically based on receipt param so crawlers get correct image
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    const receipt = params.get("receipt") || params.get("r");
+    if (receipt) {
+      const ogUrl = "https://prechained.com/.netlify/functions/og-image?receipt=" + encodeURIComponent(receipt);
+      document.getElementById("og-image-meta")?.setAttribute("content", ogUrl);
+      document.getElementById("twitter-image-meta")?.setAttribute("content", ogUrl);
+    }
+  })();
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#f0ede8;--off:#e8e4de;--white:#fff;--border:#d8d3cc;
+  --ink:#111;--ink-2:#222;--ink-3:#444;
+  --accent:#e8390e;--green:#16a34a;--green-bg:#dcfce7;
+  --amber:#d97706;--amber-bg:#fef3c7;--red:#dc2626;--red-bg:#fee2e2;
+  --mono:'JetBrains Mono',monospace;--serif:'Instrument Serif',serif;--sans:'Inter',sans-serif;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;margin:0;}
+nav{height:52px;padding:0 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:100;overflow:visible;}
+.logo{font-family:var(--serif);font-size:19px;color:var(--ink);text-decoration:none;}
+.logo b{color:var(--accent);}
+.nav-r{display:flex;align-items:center;gap:20px;overflow:visible;}
+.nav-r a{font-size:13px;color:#333;text-decoration:none;font-weight:500;}
+.nav-r a:hover{color:var(--accent);}
+.live{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--green);font-family:var(--mono);}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:blink 1.5s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.2;}}
+
+.page{max-width:680px;margin:0 auto;padding:64px 32px;}
+
+.page-title{font-family:var(--serif);font-size:clamp(32px,5vw,48px);font-weight:400;letter-spacing:-.02em;margin-bottom:8px;}
+.page-title i{color:var(--accent);}
+.page-sub{font-size:14px;color:var(--ink-2);margin-bottom:36px;line-height:1.6;}
+
+.search-wrap{position:relative;margin-bottom:12px;}
+.search-input{
+  width:100%;font-family:var(--mono);font-size:14px;
+  padding:16px 120px 16px 18px;
+  border:2px solid var(--border);border-radius:8px;
+  background:var(--white);color:var(--ink);outline:none;
+  transition:border-color .15s;
+}
+.search-input:focus{border-color:var(--ink);}
+.search-input::placeholder{color:var(--ink-3);}
+.verify-btn{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  font-size:13px;font-weight:600;
+  padding:8px 16px;border-radius:6px;
+  background:var(--ink);color:#fff;
+  border:none;cursor:pointer;font-family:var(--sans);
+  transition:background .15s;
+}
+.verify-btn:hover{background:var(--accent);}
+.search-hint{font-size:11px;color:var(--ink-3);font-family:var(--mono);margin-bottom:32px;}
+
+/* RESULT */
+.result{display:none;background:var(--white);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:32px;}
+.result.show{display:block;}
+.result-header{
+  padding:16px 20px;
+  display:flex;align-items:center;gap:12px;
+  border-bottom:1px solid var(--border);
+}
+.result-status{
+  font-size:12px;font-weight:700;
+  padding:4px 12px;border-radius:100px;
+  font-family:var(--mono);letter-spacing:.04em;
+}
+.rs-valid{background:var(--green-bg);color:var(--green);}
+.rs-invalid{background:var(--red-bg);color:var(--red);}
+.rs-pending{background:var(--amber-bg);color:var(--amber);}
+.result-title{font-size:15px;font-weight:600;color:var(--ink);}
+
+.result-body{padding:20px;}
+.rrow{display:flex;gap:16px;margin-bottom:12px;align-items:flex-start;}
+.rlbl{font-size:11px;font-weight:600;color:var(--ink-3);font-family:var(--mono);min-width:130px;text-transform:uppercase;letter-spacing:.06em;padding-top:2px;flex-shrink:0;}
+.rval{font-size:12px;color:var(--ink-2);font-family:var(--mono);word-break:break-all;line-height:1.6;}
+.rval.hi{color:var(--accent);font-weight:700;font-size:14px;font-family:var(--sans);}
+.rval.btc{color:var(--green);font-weight:600;}
+.rval.pending{color:var(--amber);font-weight:600;}
+
+.result-actions{
+  padding:16px 20px;
+  border-top:1px solid var(--border);
+  background:var(--off);
+  display:flex;gap:10px;flex-wrap:wrap;
+}
+.action-btn{
+  font-size:12px;font-weight:600;
+  padding:8px 16px;border-radius:6px;
+  border:1px solid var(--border);
+  background:var(--white);color:var(--ink);
+  cursor:pointer;font-family:var(--sans);
+  transition:all .15s;text-decoration:none;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.action-btn:hover{border-color:var(--ink);background:var(--off);}
+.action-btn.primary{background:var(--ink);color:#fff;border-color:var(--ink);}
+.action-btn.primary:hover{background:var(--accent);border-color:var(--accent);}
+
+/* ERROR */
+.error-box{
+  display:none;
+  background:var(--red-bg);border:1px solid #fca5a5;
+  border-radius:8px;padding:16px 20px;
+  font-size:13px;color:var(--red);
+  font-family:var(--mono);margin-bottom:24px;
+}
+.error-box.show{display:block;}
+
+/* LOADING */
+.loading-box{
+  display:none;
+  text-align:center;padding:32px;
+  font-size:13px;color:var(--ink-3);
+  font-family:var(--mono);
+}
+.loading-box.show{display:block;}
+
+/* WHAT IS THIS */
+.info-section{margin-top:48px;padding-top:32px;border-top:1px solid var(--border);}
+.info-title{font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:.1em;text-transform:uppercase;font-family:var(--mono);margin-bottom:16px;}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.info-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:16px;}
+.info-card-title{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px;}
+.info-card-desc{font-size:12px;color:var(--ink-3);line-height:1.6;}
+
+footer{border-top:1px solid var(--border);padding:20px 32px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--ink-3);flex-wrap:wrap;gap:10px;margin-top:48px;}
+footer a{color:var(--ink-2);text-decoration:none;font-weight:500;}
+footer a:hover{color:var(--accent);}
+
+@media(max-width:600px){
+  nav{padding:0 16px;}
+  .page{padding:40px 16px;}
+  .info-grid{grid-template-columns:1fr;}
+  .rrow{flex-direction:column;gap:4px;}
+  .rlbl{min-width:unset;}
+  footer{padding:14px 16px;flex-direction:column;}
+}
+
+/* ── NAV DROPDOWN ──────────────────────────────────────── */
+.nav-more{position:relative;}
+.nav-more-btn{background:none;border:1px solid #ccc;border-radius:6px;padding:4px 10px;font-size:13px;font-weight:500;color:#333;cursor:pointer;font-family:inherit;line-height:1;}
+.nav-more-btn:hover{border-color:var(--accent);color:var(--accent);}
+.nav-dropdown{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid #e0dbd4;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.12);min-width:240px;z-index:9999;overflow:hidden;}
+.nav-dropdown.open{display:block;}
+.nav-dropdown a{display:flex;flex-direction:column;padding:10px 16px;text-decoration:none;border-bottom:1px solid #f0ede8;}
+.nav-dropdown a:last-child{border-bottom:none;}
+.nav-dropdown a:hover{background:#f7f4f0;}
+.nav-dropdown .dd-label{font-size:13px;font-weight:600;color:#111;}
+.nav-dropdown .dd-desc{font-size:11px;color:#888;margin-top:2px;}
+
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">Pre<b>chained</b></a>
+  <div class="nav-r">
+    <div class="live"><div class="dot"></div>Recording live</div>
+    <a href="/browse">Browse</a>
+    <a href="/capture">Capture</a>
+    <a href="/verify">Verify</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a>
+    <a href="/incidents" style="color:var(--accent);font-weight:600;">Incidents ↗</a>
+    <div class="nav-more">
+      <button class="nav-more-btn" onclick="toggleMore(event)">More ▾</button>
+      <div class="nav-dropdown" id="nav-dropdown">
+        <a href="/threats"><span class="dd-label">Threat Feed</span><span class="dd-desc">Live supply-chain findings</span></a>
+        <a href="/api"><span class="dd-label">API</span><span class="dd-desc">REST API docs &amp; reference</span></a>
+        <a href="/badge"><span class="dd-label">Badge</span><span class="dd-desc">README badge for your repo</span></a>
+        <a href="https://github.com/ngr-dev1/prechained" target="_blank"><span class="dd-label">GitHub</span><span class="dd-desc">Source code (AGPL-3.0)</span></a>
+        <a href="https://github.com/ngr-dev1/prechained-archive" target="_blank"><span class="dd-label">Archive</span><span class="dd-desc">Permanent manifest archive</span></a>
+        <a href="/license"><span class="dd-label">License</span><span class="dd-desc">AGPL-3.0 terms</span></a>
+        <a href="/terms"><span class="dd-label">Terms</span><span class="dd-desc">Terms of service</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="page-title">Verify a <i>receipt.</i></div>
+  <div class="page-sub">Paste any Prechained receipt ID or SHA-384 fingerprint to instantly verify its authenticity. No account required.</div>
+
+  <div class="search-wrap">
+    <input class="search-input" type="text" id="verify-input" placeholder="NGR-PC-... or SHA-384 fingerprint" />
+    <button class="verify-btn" onclick="doVerify()">Verify</button>
+  </div>
+  <div class="search-hint">Example: NGR-PC-M9K2X4ABCD · Press Enter to verify</div>
+
+  <div class="loading-box" id="loading">⏳ Looking up record...</div>
+  <div class="error-box" id="error-box"></div>
+
+  <div class="result" id="result">
+    <div class="result-header">
+      <span class="result-status" id="result-status">✓ VERIFIED</span>
+      <span class="result-title" id="result-title">Receipt found</span>
+    </div>
+    <div class="result-body">
+      <div class="rrow"><div class="rlbl">Receipt ID</div><div class="rval hi" id="r-id">—</div></div>
+      <div class="rrow"><div class="rlbl">Package</div><div class="rval" id="r-pkg">—</div></div>
+      <div class="rrow"><div class="rlbl">Version</div><div class="rval" id="r-ver">—</div></div>
+      <div class="rrow"><div class="rlbl">Ecosystem</div><div class="rval" id="r-eco">—</div></div>
+      <div class="rrow"><div class="rlbl">SHA-384</div><div class="rval" id="r-fp">—</div></div>
+      <div class="rrow"><div class="rlbl">Integrity</div><div class="rval" id="r-integrity">—</div></div>
+      <div class="rrow"><div class="rlbl">Captured At</div><div class="rval" id="r-date">—</div></div>
+      
+      <div class="rrow"><div class="rlbl">Issued By</div><div class="rval">Prechained · NextGenRails™ · prechained.com</div></div>
+    </div>
+    <div class="result-actions">
+      <button class="action-btn primary" onclick="copyVerifyLink()">🔗 Copy verification link</button>
+      <button class="action-btn" onclick="copyReceipt()">📋 Copy receipt ID</button>
+      <a class="action-btn" id="pkg-link" href="#" target="_blank">📦 View package →</a>
+      
+      
+    </div>
+  </div>
+
+  <div class="info-section">
+    <div class="info-title">What verification proves</div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-card-title">📅 Pre-incident proof</div>
+        <div class="info-card-desc">The receipt timestamp proves the record existed before any specified incident window. Cryptographically immutable.</div>
+      </div>
+      <div class="info-card">
+        
+      <div class="info-card">
+        <div class="info-card-title">🔐 SHA-384 integrity</div>
+        <div class="info-card-desc">Every snapshot is SHA-384 fingerprinted over the canonical manifest. Your browser re-hashes the archived manifest here and only shows VERIFIED if it matches — you don't have to trust our database.</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-title">📎 Easy to share</div>
+        <div class="info-card-desc">Send a receipt link to a teammate or auditor so they can run the same check. Receipts are not legal advice or a legal determination.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>Prechained · Built by <a href="https://nextgenrails.net">NextGenRails™</a> · AGPL-3.0</span>
+  <span><a href="/">Home</a> &nbsp;·&nbsp; <a href="/browse.html">Browse</a> &nbsp;·&nbsp; <a href="/capture.html">Capture</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a> &nbsp;·&nbsp; <a href="/license.html">License</a> &nbsp;·&nbsp; <a href="https://github.com/ngr-dev1/prechained">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/ngr-dev1/prechained-archive">Archive</a> &nbsp;·&nbsp; <a href="/api.html">API</a></span>
+</footer>
+
+<script>
+let currentSnap = null;
+
+// ── Canonical fingerprint (mirror of netlify/functions/_shared.js) ──
+// Re-derive the SHA-384 from the archived manifest the exact same way the
+// backend does: strip volatile capture-metadata, recursively sort keys,
+// JSON.stringify with no whitespace, SHA-384. This is what makes a record
+// independently verifiable — we trust the recomputation, not the database.
+const ARCHIVE_REPO = 'ngr-dev1/prechained-archive';
+const VOLATILE = new Set(['captured_at','captured_by','crawler_sha384','sha384_fingerprint']);
+
+function canonicalize(v){
+  if(Array.isArray(v)) return v.map(canonicalize);
+  if(v && typeof v === 'object'){
+    const o = {};
+    for(const k of Object.keys(v).sort()){ if(VOLATILE.has(k)) continue; o[k] = canonicalize(v[k]); }
+    return o;
+  }
+  return v;
+}
+async function sha384Hex(str){
+  const buf = await crypto.subtle.digest('SHA-384', new TextEncoder().encode(str));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+function manifestUrlFor(snap){
+  if(snap.manifest_url) return snap.manifest_url;
+  if(snap.manifest_path) return `https://raw.githubusercontent.com/${ARCHIVE_REPO}/main/${snap.manifest_path}`;
+  return null;
+}
+function isCanonicalRow(snap){
+  // Canonical rows carry raw_metadata.fp:"v2". Legacy pre-OTS rows don't.
+  const fp = (snap.raw_metadata && snap.raw_metadata.fp) || snap.fingerprint_version;
+  return fp === 'v2';
+}
+// → 'verified' | 'mismatch' | 'legacy' | 'unverifiable'
+async function rehashVerify(snap){
+  const url = manifestUrlFor(snap);
+  if(!url) return isCanonicalRow(snap) ? 'unverifiable' : 'legacy';
+  let manifest;
+  try {
+    const r = await fetch(url, { cache:'no-store' });
+    if(!r.ok) return 'unverifiable';
+    manifest = await r.json();
+  } catch { return 'unverifiable'; }
+  if(!snap.sha384_fingerprint) return isCanonicalRow(snap) ? 'unverifiable' : 'legacy';
+  const recomputed = await sha384Hex(JSON.stringify(canonicalize(manifest)));
+  if(recomputed === snap.sha384_fingerprint) return 'verified';
+  // Mismatch on a canonical row = real problem. On a legacy row = expected
+  // (the old algorithm baked in a timestamp), so quarantine, don't cry tamper.
+  return isCanonicalRow(snap) ? 'mismatch' : 'legacy';
+}
+
+function fmt(d){
+  return new Date(d).toLocaleString('en-US',{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZoneName:'short'});
+}
+
+async function doVerify(){
+  const input = document.getElementById('verify-input').value.trim();
+  if(!input) return;
+
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('error-box').classList.remove('show');
+  document.getElementById('loading').classList.add('show');
+
+  try {
+    let snap = null;
+
+    // 1. Try snapshots function by receipt_id (works for recent captures)
+    const res = await fetch(`/.netlify/functions/snapshots?receipt_id=${encodeURIComponent(input)}&t=`+Date.now());
+    const d = await res.json();
+    if(res.ok && d && d.receipt_id) snap = d;
+
+    // 2. Try public API receipt lookup (covers all receipts in DB)
+    if(!snap && input.startsWith('NGR-PC-')) {
+      const res2 = await fetch(`/.netlify/functions/api?action=receipt&id=${encodeURIComponent(input)}&t=`+Date.now());
+      if(res2.ok) {
+        const d2 = await res2.json();
+        if(d2 && d2.found && d2.receipt_id) {
+          // Map API response to snap shape
+          snap = {
+            receipt_id: d2.receipt_id,
+            version: d2.version,
+            ecosystem: d2.ecosystem,
+            sha384_fingerprint: d2.sha384,
+            captured_at: d2.captured_at, manifest_url: d2.manifest_url || null,
+            fingerprint_version: d2.fingerprint_version || null,
+            package_id: null,
+            packages: { name: d2.package }
+          };
+        }
+      }
+    }
+
+    // 3. Try SHA-384 fingerprint search in recent snapshots
+    if(!snap) {
+      const res3 = await fetch(`/.netlify/functions/snapshots?limit=500&t=`+Date.now());
+      if(res3.ok){
+        const d3 = await res3.json();
+        snap = (d3.snapshots||[]).find(s => s.sha384_fingerprint === input || s.receipt_id === input);
+      }
+    }
+
+    document.getElementById('loading').classList.remove('show');
+
+    if(!snap){
+      const errBox = document.getElementById('error-box');
+      errBox.textContent = `❌ No record found for "${input}". Check the receipt ID and try again.`;
+      errBox.classList.add('show');
+      return;
+    }
+
+    currentSnap = snap;
+    const pkg = snap.packages || {};
+    const name = pkg.name || '—';
+
+    document.getElementById('r-id').textContent = snap.receipt_id || '—';
+    document.getElementById('r-pkg').textContent = name;
+    document.getElementById('r-ver').textContent = `v${snap.version}`;
+    document.getElementById('r-eco').textContent = snap.ecosystem;
+    document.getElementById('r-fp').textContent = snap.sha384_fingerprint;
+    document.getElementById('r-date').textContent = fmt(snap.captured_at);
+
+    // ── INTEGRITY GATE ── Re-hash the archived manifest in the browser and gate
+    //     the badge on THAT result — never on the database's say-so.
+    const verdict = await rehashVerify(snap);
+    const statusEl = document.getElementById('result-status');
+    const titleEl  = document.getElementById('result-title');
+    const integEl  = document.getElementById('r-integrity');
+    if(verdict === 'verified'){
+      statusEl.textContent = '✓ VERIFIED'; statusEl.className = 'result-status rs-valid';
+      titleEl.textContent = `${name} v${snap.version} · Re-hashed and authentic`;
+      integEl.innerHTML = '<span class="btc">✓ Manifest re-hashed in your browser — matches the recorded SHA-384.</span>';
+    } else if(verdict === 'mismatch'){
+      statusEl.textContent = '✗ MISMATCH'; statusEl.className = 'result-status rs-invalid';
+      titleEl.textContent = `${name} v${snap.version} · Does NOT match the archived manifest`;
+      integEl.innerHTML = '<span style="color:var(--red);font-weight:700;">✗ Re-hash differs from the recorded fingerprint — the manifest may have been altered.</span>';
+    } else if(verdict === 'legacy'){
+      statusEl.textContent = '⚠ LEGACY'; statusEl.className = 'result-status rs-pending';
+      titleEl.textContent = `${name} v${snap.version} · Legacy pre-OTS record`;
+      integEl.innerHTML = '<span class="pending">Legacy pre-OTS record — its fingerprint used an older, non-reproducible algorithm and is not independently verifiable. Re-capture pending.</span>';
+    } else {
+      statusEl.textContent = '⚠ UNVERIFIED'; statusEl.className = 'result-status rs-pending';
+      titleEl.textContent = `${name} v${snap.version} · Manifest unavailable to re-hash`;
+      integEl.innerHTML = '<span class="pending">The archived manifest could not be fetched to re-hash right now. The record exists, but verify it yourself shortly.</span>';
+    }
+    // Only set View Package link if package_id is valid
+    const pkgLink = document.getElementById('pkg-link');
+    if(snap.package_id && snap.package_id !== 'null' && snap.package_id !== 'undefined'){
+      pkgLink.href = `/package.html?id=${snap.package_id}`;
+      pkgLink.style.display = 'inline-flex';
+    } else {
+      pkgLink.style.display = 'none';
+    }
+
+    document.getElementById('result').classList.add('show');
+
+    // Update URL
+    const url = new URL(window.location);
+    url.searchParams.set('receipt', input);
+    window.history.pushState({}, '', url);
+
+  } catch(e) {
+    document.getElementById('loading').classList.remove('show');
+    const errBox = document.getElementById('error-box');
+    errBox.textContent = '❌ Verification failed. Please try again.';
+    errBox.classList.add('show');
+  }
+}
+
+function copyVerifyLink(){
+  const url = new URL(window.location);
+  if(currentSnap) url.searchParams.set('receipt', currentSnap.receipt_id);
+  navigator.clipboard.writeText(url.toString()).then(()=>alert('Verification link copied!'));
+}
+
+function copyReceipt(){
+  if(currentSnap) navigator.clipboard.writeText(currentSnap.receipt_id).then(()=>alert('Receipt ID copied!'));
+}
+
+// Enter key
+document.getElementById('verify-input').addEventListener('keydown', e => {
+  if(e.key==='Enter') doVerify();
+});
+
+// Auto-verify from URL
+const params = new URLSearchParams(window.location.search);
+const receipt = params.get('receipt') || params.get('r');
+if(receipt){
+  document.getElementById('verify-input').value = receipt;
+  doVerify();
+}
+</script>
+<script>
+function toggleMore(e){
+  e.stopPropagation();
+  var d=document.getElementById('nav-dropdown');
+  if(d) d.classList.toggle('open');
+}
+document.addEventListener('click',function(){
+  var d=document.getElementById('nav-dropdown');
+  if(d) d.classList.remove('open');
+});
+</script>
+</body>
+</html>

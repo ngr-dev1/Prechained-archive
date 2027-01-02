@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Prechained — Recorded before it happened.</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#f0ede8;--off:#e8e4de;--white:#fff;--border:#d8d3cc;
+  --ink:#111;--ink-2:#222;--ink-3:#444;
+  --accent:#e8390e;--green:#16a34a;--green-bg:#dcfce7;
+  --mono:'JetBrains Mono',monospace;--serif:'Instrument Serif',serif;--sans:'Inter',sans-serif;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;margin:0;}
+
+/* NAV */
+nav{height:52px;padding:0 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:100;overflow:visible;}
+.logo{font-family:var(--serif);font-size:19px;color:var(--ink);text-decoration:none;}
+.logo b{color:var(--accent);}
+.nav-r{display:flex;align-items:center;gap:20px;overflow:visible;}
+.nav-r a{font-size:13px;color:#333;text-decoration:none;font-weight:500;}
+.nav-r a:hover{color:var(--accent);}
+.live{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--green);font-family:var(--mono);}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:blink 1.5s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.2;}}
+
+/* HERO - full width centered */
+.hero{
+  background:var(--white);
+  border-bottom:1px solid var(--border);
+  padding:72px 40px 60px;
+  text-align:center;
+}
+.hero-kicker{
+  font-family:var(--mono);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:20px;
+}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(44px,7vw,80px);
+  font-weight:400;line-height:1.05;
+  letter-spacing:-.02em;
+  margin-bottom:20px;
+}
+.hero h1 i{color:var(--accent);}
+.hero p{
+  font-size:17px;color:var(--ink-2);
+  line-height:1.7;font-weight:300;
+  max-width:580px;margin:0 auto 36px;
+}
+.hero-stats{
+  display:flex;justify-content:center;
+  gap:48px;flex-wrap:wrap;
+}
+.hstat{display:flex;flex-direction:column;align-items:center;gap:3px;}
+.hstat-val{font-size:28px;font-weight:700;color:var(--ink);font-family:var(--mono);letter-spacing:-.02em;}
+.hstat-lbl{font-size:10px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.1em;font-weight:600;}
+
+/* ECOSYSTEM BAR */
+.eco-bar{
+  background:var(--off);
+  border-bottom:1px solid var(--border);
+  padding:24px 40px;
+}
+.eco-bar-inner{
+  max-width:1100px;margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(8,1fr);
+  gap:10px;
+}
+.eco-btn{
+  display:flex;flex-direction:column;align-items:center;
+  padding:12px 8px;
+  background:var(--white);border:1px solid var(--border);
+  border-radius:8px;text-decoration:none;
+  transition:all .15s;gap:6px;
+}
+.eco-btn:hover{border-color:var(--accent);box-shadow:0 2px 12px rgba(0,0,0,.08);}
+.eco-badge{font-size:10px;font-weight:600;padding:3px 8px;border-radius:4px;font-family:var(--mono);}
+.eb-npm{background:#fff7ed;color:#c2410c;}
+.eb-pypi{background:#eff6ff;color:#1d4ed8;}
+.eb-cargo{background:#fef2f2;color:#b91c1c;}
+.eb-github{background:#f0fdf4;color:#15803d;}
+.eb-nuget{background:#f5f3ff;color:#6d28d9;}
+.eb-maven{background:#fdf4ff;color:#7e22ce;}
+.eb-rubygems{background:#fef2f2;color:#9f1239;}
+.eb-packagist{background:#f0f9ff;color:#0369a1;}
+.eco-label{font-size:11px;color:var(--ink-2);font-weight:500;text-align:center;line-height:1.3;}
+.eco-source{font-size:10px;color:var(--ink-3);font-family:var(--mono);}
+
+/* WATERFALL */
+.wf-section{border-top:1px solid var(--border);background:var(--off);}
+.wf-bar{max-width:1100px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);}
+.wf-label{font-size:11px;font-family:var(--mono);color:var(--ink-3);letter-spacing:.1em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:8px;}
+.wf-info{font-size:11px;font-family:var(--mono);color:var(--green);font-weight:600;}
+.tbl-wrap{max-width:1100px;margin:0 auto;padding:0 32px;}
+.tbl-head{display:grid;grid-template-columns:180px 200px 80px 100px 120px;padding:9px 14px;border-bottom:1px solid var(--border);position:sticky;top:52px;background:var(--off);z-index:9;}
+.th{font-size:10px;font-weight:600;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em;}
+.feed{height:65vh;overflow-y:auto;background:var(--white);border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px;}
+.feed::-webkit-scrollbar{width:4px;}
+.feed::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px;}
+.row{display:grid;grid-template-columns:180px 200px 80px 100px 120px;padding:11px 14px;border-bottom:1px solid var(--border);align-items:center;cursor:pointer;transition:background .1s;}
+.row:hover{background:#f5f3ef;}
+.row:last-child{border-bottom:none;}
+.row.new{animation:flash .5s ease;}
+@keyframes flash{from{background:#dcfce7;}to{background:transparent;}}
+.cell{overflow:hidden;min-width:0;padding-right:6px;}
+.pname{font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pver{font-size:10px;color:var(--ink-3);font-family:var(--mono);white-space:nowrap;}
+.fp{font-family:var(--mono);font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.eco{font-size:10px;font-weight:600;padding:2px 7px;border-radius:3px;font-family:var(--mono);white-space:nowrap;}
+.e-npm{background:#fff7ed;color:#c2410c;}
+.e-pypi{background:#eff6ff;color:#1d4ed8;}
+.e-maven{background:#fdf4ff;color:#7e22ce;}
+.e-cargo{background:#fef2f2;color:#b91c1c;}
+.e-go{background:#ecfeff;color:#0e7490;}
+.e-nuget{background:#f5f3ff;color:#6d28d9;}
+.e-gh{background:#f0fdf4;color:#15803d;}
+.e-ruby{background:#fef2f2;color:#9f1239;}
+.e-pack{background:#f0f9ff;color:#0369a1;}
+.ts{font-size:11px;color:var(--ink-3);font-family:var(--mono);white-space:nowrap;}
+.anc{font-size:10px;font-family:var(--mono);padding:2px 7px;border-radius:3px;font-weight:500;white-space:nowrap;display:inline-block;}
+
+.a-anch{background:var(--green-bg);color:var(--green);border:1px solid #bbf7d0;}
+.a-p{background:#f3f4f6;color:#6b7280;border:1px solid #e5e7eb;}
+.a-xrpl{background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;}
+.wf-foot{max-width:1100px;margin:0 auto;padding:10px 32px;display:flex;justify-content:space-between;font-size:11px;color:var(--ink-3);font-family:var(--mono);}
+
+/* BOTTOM */
+.bottom{max-width:640px;margin:0 auto;padding:64px 32px;text-align:center;border-top:1px solid var(--border);}
+.bottom p{font-size:15px;color:var(--ink-2);line-height:1.8;margin-bottom:24px;}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;}
+.pill{font-size:12px;color:var(--ink-2);border:1px solid var(--border);padding:5px 14px;border-radius:100px;font-weight:500;background:var(--white);}
+
+footer{border-top:1px solid var(--border);padding:20px 32px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--ink-3);flex-wrap:wrap;gap:10px;}
+footer a{color:var(--ink-2);text-decoration:none;font-weight:500;}
+footer a:hover{color:var(--accent);}
+
+@media(max-width:900px){
+  .eco-bar-inner{grid-template-columns:repeat(4,1fr);}
+}
+@media(max-width:600px){
+  nav{padding:0 14px;}
+  .nav-r{gap:12px;}
+  .nav-r a{font-size:12px;}
+  .hero{padding:48px 20px 40px;}
+  .hero-stats{gap:24px;}
+  .hstat-val{font-size:22px;}
+  .eco-bar{padding:16px 20px;}
+  .eco-bar-inner{grid-template-columns:repeat(4,1fr);gap:8px;}
+  .eco-label{font-size:10px;}
+  .eco-source{display:none;}
+  .wf-bar,.tbl-wrap,.wf-foot{padding-left:14px;padding-right:14px;}
+  .tbl-head{grid-template-columns:minmax(0,1.5fr) 75px 80px;}
+  .tbl-head>*:nth-child(2),.tbl-head>*:nth-child(5){display:none;}
+  .row{grid-template-columns:minmax(0,1.5fr) 75px 80px;}
+  .row>*:nth-child(2),.row>*:nth-child(5){display:none;}
+  .feed{height:60vh;}
+  .bottom{padding:44px 20px;}
+  footer{padding:14px 16px;flex-direction:column;gap:6px;}
+}
+
+/* ── NAV DROPDOWN ──────────────────────────────────────── */
+.nav-more{position:relative;}
+.nav-more-btn{background:none;border:1px solid #ccc;border-radius:6px;padding:4px 10px;font-size:13px;font-weight:500;color:#333;cursor:pointer;font-family:inherit;line-height:1;}
+.nav-more-btn:hover{border-color:var(--accent);color:var(--accent);}
+.nav-dropdown{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid #e0dbd4;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.12);min-width:240px;z-index:9999;overflow:hidden;}
+.nav-dropdown.open{display:block;}
+.nav-dropdown a{display:flex;flex-direction:column;padding:10px 16px;text-decoration:none;border-bottom:1px solid #f0ede8;}
+.nav-dropdown a:last-child{border-bottom:none;}
+.nav-dropdown a:hover{background:#f7f4f0;}
+.nav-dropdown .dd-label{font-size:13px;font-weight:600;color:#111;}
+.nav-dropdown .dd-desc{font-size:11px;color:#888;margin-top:2px;}
+
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">Pre<b>chained</b></a>
+  <div class="nav-r">
+    <div class="live"><div class="dot"></div>Recording live</div>
+    <a href="/browse">Browse</a>
+    <a href="/capture">Capture</a>
+    <a href="/verify">Verify</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a>
+    <a href="/incidents" style="color:var(--accent);font-weight:600;">Incidents ↗</a>
+    <div class="nav-more">
+      <button class="nav-more-btn" onclick="toggleMore(event)">More ▾</button>
+      <div class="nav-dropdown" id="nav-dropdown">
+        <a href="/threats"><span class="dd-label">Threat Feed</span><span class="dd-desc">Live supply-chain findings</span></a>
+        <a href="/api"><span class="dd-label">API</span><span class="dd-desc">REST API docs &amp; reference</span></a>
+        <a href="/badge"><span class="dd-label">Badge</span><span class="dd-desc">README badge for your repo</span></a>
+        <a href="https://github.com/ngr-dev1/prechained" target="_blank"><span class="dd-label">GitHub</span><span class="dd-desc">Source code (AGPL-3.0)</span></a>
+        <a href="https://github.com/ngr-dev1/prechained-archive" target="_blank"><span class="dd-label">Archive</span><span class="dd-desc">Permanent manifest archive</span></a>
+        <a href="/license"><span class="dd-label">License</span><span class="dd-desc">AGPL-3.0 terms</span></a>
+        <a href="/terms"><span class="dd-label">Terms</span><span class="dd-desc">Terms of service</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO - full width centered -->
+<section class="hero">
+  <div class="hero-kicker">Free · Open Source · AGPL-3.0</div>
+  <h1>Recorded<br/><i>before it happened.</i></h1>
+  <p>A free, public archive of the software supply chain. Every captured version SHA-384 fingerprinted, permanently archived, and independently verifiable — before any attack is disclosed. New npm activity sampled every few minutes. Growing coverage across 8 ecosystems.</p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-val" id="snap-count">—</div><div class="hstat-lbl">Snapshots</div></div>
+    <div class="hstat"><div class="hstat-val" id="pkg-count">—</div><div class="hstat-lbl">Packages</div></div>
+    <div class="hstat"><div class="hstat-val" id="capture-count">—</div><div class="hstat-lbl">On-Demand Captures</div></div>
+    <div class="hstat"><div class="hstat-val">8</div><div class="hstat-lbl">Ecosystems</div></div>
+    <div class="hstat"><div class="hstat-val">$0</div><div class="hstat-lbl">Cost</div></div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM BAR -->
+<div class="eco-bar">
+  <div class="eco-bar-inner">
+    <a class="eco-btn" href="/browse.html?eco=npm">
+      <span class="eco-badge eb-npm">npm</span>
+      <span class="eco-label">npm Registry</span>
+      <span class="eco-source">npmjs.com ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=pypi">
+      <span class="eco-badge eb-pypi">PyPI</span>
+      <span class="eco-label">Python</span>
+      <span class="eco-source">pypi.org ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=cargo">
+      <span class="eco-badge eb-cargo">Cargo</span>
+      <span class="eco-label">Rust</span>
+      <span class="eco-source">crates.io ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=github">
+      <span class="eco-badge eb-github">GitHub</span>
+      <span class="eco-label">Repos</span>
+      <span class="eco-source">github.com ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=nuget">
+      <span class="eco-badge eb-nuget">NuGet</span>
+      <span class="eco-label">.NET</span>
+      <span class="eco-source">nuget.org ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=maven">
+      <span class="eco-badge eb-maven">Maven</span>
+      <span class="eco-label">Java</span>
+      <span class="eco-source">maven.org ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=rubygems">
+      <span class="eco-badge eb-rubygems">Ruby</span>
+      <span class="eco-label">RubyGems</span>
+      <span class="eco-source">rubygems.org ↗</span>
+    </a>
+    <a class="eco-btn" href="/browse.html?eco=packagist">
+      <span class="eco-badge eb-packagist">PHP</span>
+      <span class="eco-label">Packagist</span>
+      <span class="eco-source">packagist.org ↗</span>
+    </a>
+  </div>
+</div>
+
+<!-- RETENTION NOTICE -->
+<div style="max-width:900px;margin:0 auto 24px;padding:0 16px;">
+  <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:14px 18px;font-size:13px;color:#166534;display:flex;gap:12px;align-items:flex-start;line-height:1.6;">
+    <span style="font-size:16px;flex-shrink:0;">🔒</span>
+    <span>
+      <b>How retention works:</b> Every captured manifest is written to the
+      <a href="https://github.com/ngr-dev1/prechained-archive" target="_blank" style="color:#15803d;font-weight:600;text-decoration:underline;">permanent GitHub archive</a>
+      The live database is then pruned periodically, keeping the
+      <b>3 most recent versions per package</b> plus any <b>flagged/threat-alert records</b> always.
+      Rows that have never been archived (no manifest path) are also never deleted.
+      Older unflagged records are removed from the live index only — their manifests remain
+      in the GitHub archive and are still fully verifiable at
+      <a href="/verify.html" style="color:#15803d;font-weight:600;text-decoration:underline;">prechained.com/verify</a>.
+    </span>
+  </div>
+</div>
+
+<!-- WATERFALL -->
+<div class="wf-section">
+  <div class="wf-bar">
+    <div class="wf-label"><div class="dot"></div>Live capture waterfall</div>
+    <div class="wf-info" id="wf-info">● live</div>
+  </div>
+  <div class="tbl-wrap">
+    <div class="tbl-head">
+      <div class="th">Package</div>
+      <div class="th">Fingerprint</div>
+      <div class="th">Ecosystem</div>
+      <div class="th">Captured</div>
+      
+    </div>
+    <div class="feed" id="feed">
+      <div style="text-align:center;padding:40px;color:var(--ink-3);font-family:var(--mono);font-size:12px;">Loading feed...</div>
+    </div>
+  </div>
+  <div class="wf-foot">
+    <span><b id="feed-shown">0</b> shown · <b id="feed-total">—</b> total</span>
+    <span style="color:var(--green);">● live stats · archive updated every 10 minutes</span>
+  </div>
+</div>
+
+<!-- BOTTOM -->
+<section class="bottom">
+  <p>No login. No signup. No upload. Every package Prechained captures is SHA-384 fingerprinted at the moment of capture and permanently archived to GitHub. When an attack is disclosed, a pre-incident receipt may already exist — a record of its published details before anything changed.</p>
+  <div class="pills">
+    <div class="pill">Free forever</div>
+    <div class="pill">AGPL-3.0</div>
+    <div class="pill">npm activity sampling</div>
+    <div class="pill">Manifests archived to GitHub</div>
+    <div class="pill">Independently verifiable</div>
+    <div class="pill">Pre-incident receipts</div>
+  </div>
+  <div style="margin-top:20px;">
+    <a href="https://cbomcompliance.com/verify.html" target="_blank">
+      <img src="https://cbomcompliance.com/.netlify/functions/badge?receipt_id=NGR-CBOM-8ED22D90DD7D" alt="CBOM Verified NGR-CBOM-8ED22D90DD7D" style="height:24px;"/>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <span>Prechained · Built by <a href="https://nextgenrails.net">NextGenRails™</a></span>
+  <span><a href="https://github.com/ngr-dev1/prechained">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/ngr-dev1/prechained-archive">Archive</a> &nbsp;·&nbsp; <a href="/verify.html">Verify</a> &nbsp;·&nbsp; <a href="/capture.html">Capture</a>
+    <a href="/threats" style="color:var(--accent);font-weight:600;">Threat Feed ↗</a> &nbsp;·&nbsp; <a href="/incidents" style="color:var(--accent);font-weight:600;">Incidents ↗</a> &nbsp;·&nbsp; <a href="/license.html">License</a> <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/api.html">API</a></span>
+</footer>
+
+<script>
+const shown=new Set();
+let offset=0,loading=false,lastTotal=0;
+
+function ago(d){
+  const s=Math.floor((Date.now()-new Date(d))/1000);
+  if(s<10)return'just now';if(s<60)return s+'s ago';
+  if(s<3600)return Math.floor(s/60)+'m ago';
+  return Math.floor(s/3600)+'h ago';
+}
+function ecoC(e){
+  const m={npm:'e-npm',pypi:'e-pypi',maven:'e-maven',cargo:'e-cargo',go:'e-go',nuget:'e-nuget',github:'e-gh',rubygems:'e-ruby',packagist:'e-pack'};
+  return m[(e||'').toLowerCase()]||'e-npm';
+}
+function ancH(s){
+  return'<span class="anc a-anch">✓ Recorded</span>';
+}
+function ecoUrl(e,name){
+  const m={npm:`https://npmjs.com/package/${name}`,pypi:`https://pypi.org/project/${name}`,maven:`https://search.maven.org/artifact/${name}`,cargo:`https://crates.io/crates/${name}`,go:`https://pkg.go.dev/${name}`,nuget:`https://nuget.org/packages/${name}`,github:`https://github.com/${name}`,rubygems:`https://rubygems.org/gems/${name}`,packagist:`https://packagist.org/packages/${name}`};
+  return m[(e||'').toLowerCase()]||'#';
+}
+function rowH(s,isNew){
+  const name=s.packages?.name||'—';
+  return`<div class="row${isNew?' new':''}" onclick="location='/package.html?id=${s.package_id}'">
+    <div class="cell"><div class="pname">${name}</div><div class="pver">v${s.version}${s.raw_metadata?.license?' · '+s.raw_metadata.license:''}</div></div>
+    <div class="cell"><span class="fp">${s.sha384_fingerprint.slice(0,9)}...${s.sha384_fingerprint.slice(-6)}</span></div>
+    <div class="cell"><a href="${ecoUrl(s.ecosystem,name)}" target="_blank" onclick="event.stopPropagation()" class="eco ${ecoC(s.ecosystem)}" style="text-decoration:none;">${s.ecosystem} ↗</a></div>
+    <div class="cell"><span class="ts">${ago(s.captured_at)}</span></div>
+    <div class="cell">${ancH(s)}</div>
+  </div>`;
+}
+
+async function refreshBtcBlock(){
+  try{
+    const r=await fetch('https://blockstream.info/api/blocks/tip/height');
+    const block=await r.text();
+    
+  }catch(e){}
+}
+
+async function refreshStats(){}
+
+async function refreshFeed(){
+  try{
+    const r=await fetch('/.netlify/functions/snapshots?limit=50&offset=0&t='+Date.now());
+    const d=await r.json();
+    if(!d.snapshots?.length)return;
+    // Update counts from the same response — no separate stats call needed
+    if(d.total_snapshots!=null){
+      document.getElementById('snap-count').textContent=d.total_snapshots.toLocaleString();
+      document.getElementById('feed-total').textContent=d.total_snapshots.toLocaleString();
+      if(lastTotal>0&&d.total_snapshots>lastTotal){
+        const diff=d.total_snapshots-lastTotal;
+        document.getElementById('wf-info').textContent=`↑ +${diff} new`;
+        setTimeout(()=>document.getElementById('wf-info').textContent='● live',3000);
+      }
+      lastTotal=d.total_snapshots;
+    }
+    if(d.total_packages!=null){
+      document.getElementById('pkg-count').textContent=d.total_packages.toLocaleString();
+    }
+    // Fetch on-demand capture count
+    fetch('/.netlify/functions/snapshots?capture_count=1')
+      .then(r=>r.json()).then(d=>{
+        if(d.capture_count!=null)
+          document.getElementById('capture-count').textContent=d.capture_count.toLocaleString();
+      }).catch(()=>{});
+    const feed=document.getElementById('feed');
+    const newOnes=d.snapshots.filter(s=>!shown.has(s.id));
+    if(shown.size===0){
+      feed.innerHTML=d.snapshots.map(s=>{shown.add(s.id);return rowH(s,false);}).join('');
+      offset=d.snapshots.length;
+    }else if(newOnes.length){
+      feed.insertAdjacentHTML('afterbegin',newOnes.map(s=>{shown.add(s.id);return rowH(s,true);}).join(''));
+    }
+    document.getElementById('feed-shown').textContent=shown.size;
+  }catch(e){}
+}
+
+async function loadMore(){
+  if(loading)return;loading=true;
+  try{
+    const r=await fetch(`/.netlify/functions/snapshots?limit=50&offset=${offset}&t=`+Date.now());
+    const d=await r.json();
+    if(!d.snapshots?.length){loading=false;return;}
+    const feed=document.getElementById('feed');
+    const fresh=d.snapshots.filter(s=>!shown.has(s.id));
+    if(fresh.length){
+      feed.insertAdjacentHTML('beforeend',fresh.map(s=>{shown.add(s.id);return rowH(s,false);}).join(''));
+      offset+=fresh.length;
+      document.getElementById('feed-shown').textContent=shown.size;
+    }
+  }catch(e){}
+  loading=false;
+}
+
+document.getElementById('feed').addEventListener('scroll',function(){
+  if(this.scrollHeight-this.scrollTop-this.clientHeight<250)loadMore();
+});
+
+refreshStats();refreshFeed();
+setInterval(()=>{refreshStats();refreshFeed();},5000);
+
+// Trigger crawler on page load — throttled to once per 10 minutes
+async function triggerCrawler(){
+  const INTERVAL = 10 * 60 * 1000;
+  const last = parseInt(localStorage.getItem('crawler_last') || '0');
+  if (Date.now() - last < INTERVAL) return;
+  localStorage.setItem('crawler_last', Date.now().toString());
+  try{ await fetch('/.netlify/functions/crawler-all?t='+Date.now()); }catch(e){}
+}
+triggerCrawler();
+setInterval(triggerCrawler, 10*60*1000);
+</script>
+
+<script>
+// NGR Geo — fetches approximate location from IP, stores in window._ngr_geo
+// IP never stored — only country, city, region derived from it
+(function(){
+  fetch('https://ipapi.co/json/')
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d && d.country_name){
+        window._ngr_geo = {
+          country: d.country_name || null,
+          city: d.city || null,
+          region: d.region || null
+        };
+      }
+    })
+    .catch(function(){});
+})();
+</script>
+<script>
+(function() {
+  var SUPABASE_URL = "https://lchwaheggemowdzpbwkh.supabase.co";
+  var SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxjaHdhaGVnZ2Vtb3dkenBid2toIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc5OTk3OTMsImV4cCI6MjA5MzU3NTc5M30.XwGTtknJ4GpZT08LTXkoxvPeESjxeiYunFYeHU__t7U";
+  var payload = {
+    domain: window.location.hostname,
+    page: window.location.pathname,
+    referrer: document.referrer || "direct",
+    user_agent: navigator.userAgent
+  };
+  function record(data) {
+    fetch(SUPABASE_URL + "/rest/v1/page_views", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "apikey": SUPABASE_KEY, "Authorization": "Bearer " + SUPABASE_KEY },
+      body: JSON.stringify(data)
+    }).catch(function(){});
+  }
+  // Wait up to 1s for geo then record
+  var recorded = false;
+  function tryRecord() {
+    if (recorded) return;
+    recorded = true;
+    record(Object.assign(payload, window._ngr_geo || {}));
+  }
+  setTimeout(tryRecord, 1000);
+  document.addEventListener('ngr_geo_ready', tryRecord);
+})();
+</script>
+<script>
+function toggleMore(e){
+  e.stopPropagation();
+  var d=document.getElementById('nav-dropdown');
+  if(d) d.classList.toggle('open');
+}
+document.addEventListener('click',function(){
+  var d=document.getElementById('nav-dropdown');
+  if(d) d.classList.remove('open');
+});
+</script>
+</body>
+</html>
